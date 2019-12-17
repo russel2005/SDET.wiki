@@ -104,9 +104,8 @@ To run both the browsers in parallel, use the below code in your testng.xml file
  `</classes>`
  `</test> `
 `</suite>`
-   ------------------------------
-  `public class ParallelTests {`
-  
+ 
+  `public class ParallelTests {`  
   `@Test`
   `public void getFirefox(){`
     `WebDriver driver = new FirefoxDriver();`
@@ -120,7 +119,7 @@ To run both the browsers in parallel, use the below code in your testng.xml file
     `driver.get("http://www.XYZ.com");`
     `driver.close();`
    `}`
-   ===============================
+  
   ### 9)How to use in Assertions:
 Assert.assertEqual(String actual,String expected, String message) 
 Assert.assertTrue(condition, message)
