@@ -77,7 +77,6 @@ let’s see the complete testng.xml file
 </suite>
 
 ### 7)TestNG DataProviders
-==================================
 `public class DataProviderClass{`
   `@Test (dataProvider = 'getData')`
   `public void loginTest(String Uid, String Pwd){`
@@ -96,7 +95,6 @@ let’s see the complete testng.xml file
     `return data;`
    `}`
   `}`
-  ================================
  ###  8)Parallel Test Execution In TestNG:
 To run both the browsers in parallel, use the below code in your testng.xml file.
 `<suite name="softwaretestingmaterial" parallel="methods" thread-count="2">`
