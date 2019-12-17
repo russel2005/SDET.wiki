@@ -34,21 +34,21 @@ Sample testng.xml file:
 
 ### 3)	How to Group Test?
 @Test (groups = { "smokeTest", "functionalTest" })
-<?xml version="1.0" encoding="UTF-8"?>
-   <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" > 
-   <suite name="softwaretestingmaterial">
-     <test name="testngTest"> 
-        <groups>
-            <run>
-                <include name="smokeTest" />
-            </run>
-         </groups> 
-      <classes>
-           <class name="softwareTestingMaterial.TestCase1" />
-          <class name="softwareTestingMaterial.TestCase2" />
-     </classes>
- </test>
-</suite>
+`<?xml version="1.0" encoding="UTF-8"?>`
+   `<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" > `
+   `<suite name="softwaretestingmaterial">`
+     `<test name="testngTest"> `
+        `<groups>`
+            `<run>`
+                `<include name="smokeTest" />`
+            `</run>`
+         `</groups> `
+      `<classes>`
+           `<class name="softwareTestingMaterial.TestCase1" />`
+          `<class name="softwareTestingMaterial.TestCase2" />`
+     `</classes>`
+ `</test>`
+`</suite>`
 ### 4)How to run multiple times testng test? 
 @Test(invocationCount = 100)
 
@@ -78,51 +78,51 @@ let’s see the complete testng.xml file
 
 ### 7)TestNG DataProviders
 ==================================
-public class DataProviderClass{
-  @Test (dataProvider = 'getData')
-  public void loginTest(String Uid, String Pwd){
-    System.out.println("user" + Uid);
-    System.out.println("Pass" + Pwd);
-  }
+`public class DataProviderClass{`
+  `@Test (dataProvider = 'getData')`
+  `public void loginTest(String Uid, String Pwd){`
+    `System.out.println("user" + Uid);`
+    `System.out.println("Pass" + Pwd);`
+  `}`
   
-  @DataProvider(name='getData')
-  public Object[][] getData(){
-  //Object [][] data = new Object [row][col];
-  Object [][] data = new Object [2][2];
+  `@DataProvider(name='getData')`
+  `public Object[][] getData(){`
+  `//Object [][] data = new Object [row][col];`
+  `Object [][] data = new Object [2][2];`
   
-    data[0][0] = "firstUid";
-    data[0][1] = "firstPwd";
-    data[1][0] = "secUid";
-    data[1][1] = "secPwd";
-    return data;
-   }
-  }
+    `data[0][0] = "firstUid";`
+    `data[0][1] = "firstPwd";`
+    `data[1][0] = "secUid";`
+    `data[1][1] = "secPwd";`
+    `return data;`
+   `}`
+  `}`
   ================================
  ###  8)Parallel Test Execution In TestNG:
 To run both the browsers in parallel, use the below code in your testng.xml file.
-<suite name="softwaretestingmaterial" parallel="methods" thread-count="2">
- <test name="testngTest">
-  <classes>
-    <class name="softwareTestingMaterial.ParallelTest" />
- </classes>
- </test> 
-</suite>
+`<suite name="softwaretestingmaterial" parallel="methods" thread-count="2">`
+ `<test name="testngTest">`
+  `<classes>`
+    `<class name="softwareTestingMaterial.ParallelTest" />`
+ `</classes>`
+ `</test> `
+`</suite>`
    ------------------------------
-  public class ParallelTests {
+  `public class ParallelTests {`
   
-  @Test
-  public void getFirefox(){
-    WebDriver driver = new FirefoxDriver();
-    driver.get("http://www.XYZ.com");
-    driver.close();
-   }
+  `@Test`
+  `public void getFirefox(){`
+    `WebDriver driver = new FirefoxDriver();`
+    `driver.get("http://www.XYZ.com");`
+    `driver.close();`
+   `}`
    
-   @Test
-  public void getChrome
-    WebDriver driver = new ChromeDriver();
-    driver.get("http://www.XYZ.com");
-    driver.close();
-   }
+   `@Test`
+  `public void getChrome`
+    `WebDriver driver = new ChromeDriver();`
+    `driver.get("http://www.XYZ.com");`
+    `driver.close();`
+   `}`
    ===============================
   ### 9)How to use in Assertions:
 Assert.assertEqual(String actual,String expected, String message) 
