@@ -114,12 +114,12 @@ To run both the browsers in parallel, use the below code in your testng.xml file
    `}`
    
    `@Test`
-  `public void getChrome`
+  `public void getChrome(){`
     `WebDriver driver = new ChromeDriver();`
     `driver.get("http://www.XYZ.com");`
     `driver.close();`
    `}`
-  
+  `}`
   ### 9)How to use in Assertions:
 Assert.assertEqual(String actual,String expected, String message) 
 Assert.assertTrue(condition, message)
@@ -127,8 +127,51 @@ Assert.assertFalse(condition, message)
 Soft Assert – Soft Assert collects errors during @Test. Soft Assert does not throw an exception when an assert fails and would continue with the next step after the assert statement.
 Note:  If you forget to call assertAll() at the end of your test, the test will pass even if any assert objects threw exceptions as shown in the above example. So don’t forget to add assertAll()
  
-###  10)TestNG Listeners implements
-Step1) I am implementing onTestSuccess, onTestSkipped, onTestFailure methods.
+###  10)Priority in TestNG with multiple classes?
+Two class with @Test with priority…
+`@Test( priority = 1 )`
+`public void testA1() {     System.out.println("testA1"); }`
+
+`@Test( priority = 2 )`
+`public void testA2() {    System.out.println("testA2"); }`
+
+`@Test( priority = 3 )`
+`public void testA3() {    System.out.println("testA3"); }`
+... and ...
+`@Test( priority = 1 )`
+`public void testB1() {    System.out.println("testB1"); }`
+
+`@Test( priority = 2 )`
+`public void testB2() {     System.out.println("testB2"); }`
+
+`@Test( priority = 3 )`
+`public void testB3() {     System.out.println("testB3"); }`
+Output: 
+testA1
+testB1
+testA2
+testB2
+testA3
+testB3
+but expecting result:
+testA1
+testA2
+testA3
+testB1
+testB2
+testB3
+so in this case, In your suite xml use group-by-instances="true"
+`<suite thread-count="2" verbose="10" name="testSuite" parallel="tests">`
+`<test verbose="2" name="MytestCase" group-by-instances="true">`
+    `<classes>`
+        `<class name="com.crazytests.dataproviderissue.TestClass1" />`
+        `<class name="com.crazytests.dataproviderissue.TestClass2" />`
+    `</classes>`
+`</test>`
+`</suite> `
+Here you have to consider 2 points :
+a.	If you are not using any priority in your test method then TestNG assign by default priority=0 to the Test Method
+b.	If there is same priority assign to test methods then execution order will be alphabetically.
 
   
    
