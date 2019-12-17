@@ -147,19 +147,19 @@ Two class with @Test with priority…
 `@Test( priority = 3 )`
 `public void testB3() {     System.out.println("testB3"); }`
 Output: 
-testA1
-testB1
-testA2
-testB2
-testA3
-testB3
+* testA1
+* testB1
+* testA2
+* testB2
+* testA3
+* testB3
 but expecting result:
-testA1
-testA2
-testA3
-testB1
-testB2
-testB3
+* testA1
+* testA2
+* testA3
+* testB1
+* testB2
+* testB3
 so in this case, In your suite xml use group-by-instances="true"
 `<suite thread-count="2" verbose="10" name="testSuite" parallel="tests">`
 `<test verbose="2" name="MytestCase" group-by-instances="true">`
@@ -169,11 +169,31 @@ so in this case, In your suite xml use group-by-instances="true"
     `</classes>`
 `</test>`
 `</suite> `
-Here you have to consider 2 points :
-a.	If you are not using any priority in your test method then TestNG assign by default priority=0 to the Test Method
-b.	If there is same priority assign to test methods then execution order will be alphabetically.
+**Here you have to consider 2 points :**
+1. If you are not using any priority in your test method then TestNG assign by default priority=0 to the Test Method
+2. If there is same priority assign to test methods then execution order will be alphabetically.
 
-  
+### 11)	TestNG.xml with POM.xml
+ ` <profiles>`
+   `<profile>`
+      `<id>selenium-tests</id>`
+      `<build>`
+         `<plugins>`
+            `<plugin>`
+               `<groupId>org.apache.maven.plugins</groupId>`
+               `<artifactId>maven-surefire-plugin</artifactId>`
+               `<version>2.12.4</version>`
+               `<configuration>`
+                  `<suiteXmlFiles>`
+                     `<suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>`
+                  `</suiteXmlFiles>`
+               `</configuration>`
+            `</plugin>     `
+         `</plugins>`
+      `</build>`
+   `</profile>`
+`</profiles>`
+
    
 
 
