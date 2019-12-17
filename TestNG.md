@@ -169,6 +169,7 @@ so in this case, In your suite xml use group-by-instances="true"
     `</classes>`
 `</test>`
 `</suite> `
+
 **Here you have to consider 2 points :**
 1. If you are not using any priority in your test method then TestNG assign by default priority=0 to the Test Method
 2. If there is same priority assign to test methods then execution order will be alphabetically.
