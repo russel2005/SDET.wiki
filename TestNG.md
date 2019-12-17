@@ -18,19 +18,19 @@ Some other TestNG Annotations, we need to discuss here are mentioned below:
 @Factory: used by TestNG as Test classes. The method must return Object[ ].
 @Listeners: used with test class. It helps in writing logs and results.
 Sample testng.xml file:
-<suite name="softwaretestingmaterial">
-  <test name="testngTest">
-   <classes>
-     <class name="softwareTestingMaterial.STMTestNGClass" />
-   </classes>
- </test>
-</suite>
+`<suite name="softwaretestingmaterial">`
+  `<test name="testngTest">`
+   `<classes>`
+     `<class name="softwareTestingMaterial.STMTestNGClass" />`
+   `</classes>`
+ `</test>`
+`</suite>`
 
 ### 1)How To Ignore/Skipping TestNG Test?
-@Test(enabled = false).  another way of skipping a test method is by using throw new SkipException() exception.
+`@Test(enabled = false).`  another way of skipping a test method is by using throw new SkipException() exception.
 
 ### 2)TestNG Dependencies:
-@Test(dependsOnMethods = {"testCase2"})
+`@Test(dependsOnMethods = {"testCase2"})`
 
 ### 3)	How to Group Test?
 @Test (groups = { "smokeTest", "functionalTest" })
@@ -50,21 +50,21 @@ Sample testng.xml file:
  `</test>`
 `</suite>`
 ### 4)How to run multiple times testng test? 
-@Test(invocationCount = 100)
+`@Test(invocationCount = 100)`
 
 5)Always run test
-@BeforeClass( alwaysRun = true )
+`@BeforeClass( alwaysRun = true )`
 
 ### 6)How to Parameterized test with tenstng xml?
-public class ParameterizedTest { 
- @Test
- @Parameters("browser")
- public void parameterizedTest(String browser){
- 	if(browser.equals("firefox")){
- 	   System.out.println("Open Firefox Driver");
-      }else if(browser.equals("chrome")){
- 	   System.out.println("Open Chrome Driver");
- } } }
+`public class ParameterizedTest { `
+ `@Test`
+ `@Parameters("browser")`
+ `public void parameterizedTest(String browser){`
+ 	`if(browser.equals("firefox")){`
+ 	   `System.out.println("Open Firefox Driver");`
+      `}else if(browser.equals("chrome")){`
+ 	   `System.out.println("Open Chrome Driver");`
+ `} } }`
 
 let’s see the complete testng.xml file
 <suite name="softwaretestingmaterial">
@@ -88,8 +88,7 @@ let’s see the complete testng.xml file
   `@DataProvider(name='getData')`
   `public Object[][] getData(){`
   `//Object [][] data = new Object [row][col];`
-  `Object [][] data = new Object [2][2];`
-  
+  `Object [][] data = new Object [2][2];`  
     `data[0][0] = "firstUid";`
     `data[0][1] = "firstPwd";`
     `data[1][0] = "secUid";`
