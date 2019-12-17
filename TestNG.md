@@ -195,6 +195,15 @@ so in this case, In your suite xml use group-by-instances="true"
    `</profile>`
 `</profiles>`
 ***
+### 12) How to run TestNG test form Command prompt?
+Also yo ucould run TestNG using Batch file(.bat file)
+Copy the below code and place it in a notepad and save the file using .bat extension.
+
+`set projectLocation=C:\testng\Project`
+`cd %projectLocation%`
+`set classpath=%projectLocation%\bin;%projectLocation%\lib\*`
+`java org.testng.TestNG %projectLocation%\testng.xml`
+`pause`
 
 
    
