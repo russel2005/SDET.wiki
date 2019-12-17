@@ -124,7 +124,8 @@ To run both the browsers in parallel, use the below code in your testng.xml file
 Assert.assertEqual(String actual,String expected, String message) 
 Assert.assertTrue(condition, message)
 Assert.assertFalse(condition, message)
-Soft Assert – Soft Assert collects errors during @Test. Soft Assert does not throw an exception when an assert fails and would continue with the next step after the assert statement.
+
+**Soft Assert** – Soft Assert collects errors during @Test. Soft Assert does not throw an exception when an assert fails and would continue with the next step after the assert statement.
 Note:  If you forget to call assertAll() at the end of your test, the test will pass even if any assert objects threw exceptions as shown in the above example. So don’t forget to add assertAll()
  
 ###  10)Priority in TestNG with multiple classes?
