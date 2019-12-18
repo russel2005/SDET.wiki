@@ -11,10 +11,10 @@ Ex: By.xpath("//td[contains(text(),'" + account + "')]/ancestor::span[@class='co
 
 Ex: cssSelector:
 <div id="container" style="background-color: transparent;">
-1) id > **div#container**
+1) id > `div#container`
 
 <section class="sliderspace", style="background-color: rgb(255,255,255);">
-2) class > **section.sliderspace**
+2) class > `section.sliderspace`
 
 <a class="menu-link main-menu-link" href="http://www.xyz.com/expertise/">
 3) `a.menu-link.main-menu-link`
