@@ -23,6 +23,7 @@ Ex: cssSelector:
 4)start-with ==^, `ul[id^='menu-top']`
 
 <li id="menu-item-2533" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2533" style="background-color: transparent;">
+
 5) end-with==$, `li[id$='item-2533']`
 
 6)contain=*, `li[class*='object-custom']`
