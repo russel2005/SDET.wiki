@@ -8,18 +8,18 @@ Q.  Search a file with specific name
 * this is line 1 UNIX UNIX
 * this is line 2 unix
 * this is line 3 Unix Unix
-Q. lists running processes
+**Q. lists running processes**
 `$ps –aux  or $ps ux`
 `$sudo ps –a`
-Q. search for a particular Unix process using 
+**Q. search for a particular Unix process using **
 `$ps aux | grep firefox`  or  pidof firefox  output get PID(process id)
 `$sudo ps aux | grep httpd` or `ps –ef |grep httpd`
-Q. Kill the process using PID
+**Q. Kill the process using PID**
 `$ sudo kill 3486`  or $ sudo kill -9 3486 or #kill 3486
-Q. What is the pwd command? Current directory
-Q.Write a command that will look for files with an extension "c", and has the occurrence of the string "apple" in it.
+**Q. What is the pwd command? Current directory**
+**Q.Write a command that will look for files with an extension "c", and has the occurrence of the string "apple" in it.**
 `$ Find ./ -name "*.c" | xargs grep –i "apple"`
-Q. Write a command that will display all .txt files, including its individual permission.
+**Q. Write a command that will display all .txt files, including its individual permission.**
 `ls -al *.txt`
 `ls –lrt   showing sort by time in reverse order`
 `ls /  root directory`
@@ -27,26 +27,26 @@ Q. Write a command that will display all .txt files, including its individual pe
 `ls ~  list user’s home directory`
 `ls –d $PWD/*   list files and directoris with full path`
 `ls > out.txt   create a output file in current directory`
-Q.WC Command for word count
+**Q.WC Command for word count**
 `$ wc file.txt `  , for line#> `$wc –l file.txt`, for word#> `$wc –w file.txt`, for bytes> `$ wc –c file.txt`.
 12  16  112  file.txt    here, 12 > line#, 16>word#, 112>bytes
-Q.Case insensitive search > you can force grep to ignore word case i.e match boo, Boo, BOO
+**Q.Case insensitive search > you can force grep to ignore word case i.e match boo, Boo, BOO**
 `$ grep -i “boo” /file`
-Q. Searching in all files recursively using grep –r
+**Q. Searching in all files recursively using grep –r**
 `$ grep -r 'word' /path/to/file`
-Q. String count
+**Q. String count**
 `$ grep -c 'go' /path/to/file`   output: 6
-Q. matching the line start with or end with a string
+**Q. matching the line start with or end with a string**
 `$ grep "^unix" geekfile.txt`
 `$ grep "os$" geekfile.txt`
 Note: grep –v for non match, -w force match words, -n line number
-Q. Search 2 different words
+**Q. Search 2 different words**
 `$ egrep -w 'word1|word2' /path/to/file`
-Q. Rename file main.c to main.bak
+**Q. Rename file main.c to main.bak**
 `$ mv main.c main.bak`
 `$ mv *.c bak`  move all c files to current bak subdirectory
 `$ mv main.c def.h` /home/usr/rapid/  file to
-Q. Show first 10 lines of a file by head
+**Q. Show first 10 lines of a file by head**
 `$ head -n 5 /etc/passwd`
 Q. Permissions of the file by chmod
 `$chmod u=rwx,g=rx,o=r filename` not space, user, group, other respectively
