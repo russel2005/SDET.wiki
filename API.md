@@ -16,11 +16,12 @@ HEAD = must not return response body.
 5xx means that it is a server issue, whereas 4xx means that the client did something wrong
 
 
-Authentication vs Authorization?
-1)Authentication> who you are, the process of identifying a user.	
-1)Authorization> what you can do, like what permission/ privilege to resources you have
-2)Authentication> Occurs before authorization	
-2)Authorization>  Occurs after authentication
+**Authentication vs Authorization?**
+**Authentication**
+* 1) who you are, the process of identifying a user.	
+* 2) Occurs before authorization.
 
-3)Authorization> Can be assigned by user name or by role.
-What all user can perform? Ex: Read, Write, Delete.
+**Authorization**
+* 1) what you can do, like what permission/ privilege to resources you have
+* 2) Occurs after authentication.
+* 3) Authorization> Can be assigned by user name or by role. What all user can perform? Ex: Read, Write, Delete.
