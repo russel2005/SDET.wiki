@@ -21,8 +21,8 @@ public class RunAdHocCukes {
 
 **What approach you follow TDD vs BDD?**
 **TDD** (Test Driven Development)
-* 1) TDD focuses on how the functionality is implemented	                        
-* 2)Tests in TDD can only be understood by people with programming knowledge,   
+* 1) TDD focuses on how the functionality is implemented.	                        
+* 2) Tests in TDD can only be understood by people with programming knowledge.  
 * 3) TDD results in improved quality of code, high test coverage and the code that is more reusable and flexible
 
 ** BDD **(Behavior Driven Development)
