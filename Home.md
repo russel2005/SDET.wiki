@@ -1,1 +1,33 @@
-Welcome to the SDET wiki!
+
+**Tell me about yourself:**
+1. I’m having around __yrs of QA experience. Last __ yrs totally involved automation activities but It’s not like I’m not involved any functional/manual testing. I would say 60/40 % automation/manual testing have done.
+1. I’m pretty much familiar/comfortable all manual testing activities also STLC, Defect life cycle, creating test cases, test scenario, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports.
+1. I do have good Exposure with selenium TestNG/BDD cucumber framework with java and familiar with all OOPS concept. Also familiar & hands-on experience to create feature file from legacy testcases.
+1. I do have hands-on experience with Maven build tool and CI tools like Jenkins, Bamboo. Bitbucket & Git as a code management tool.
+1. I do have very good exposure in agile methodology with Scrum, project sprint, user story, task, epic, backlog, Kanban board for project management.
+1. API testing with Soup UI, Postman & Rest Assured. And check NoSQL database like Elasticsearch, MongoDB
+1. Hands on experience Database backend testing with Oracle/sql server DB
+
+What is your role responsibilities?
+Working as a Sr. Automation Engg, doing 60/40 % auto/manual testing.
+Involved in sprint plan of the project
+Identified the test sets to be automated
+Analyzed user stories and develop Test scenarios and Test cases.
+Have you created any Framework?
+If you are a beginner: You can say “No, I didn’t get a chance to create framework from the scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
+If you are a beginner but have good knowledge on creating framework: You can say “Yes, I have involved in developing framework along with other automation tester in my company.”
+If you are an experienced tester: You can say “I have contributed in developing framework.” or You can say “Yes, I have created framework from the scratch. There was no automation process in my previous company. I designed the framework from the scratch.”
+
+Can you explain the Framework which you have used in your Selenium Project?
+We need to specify in and out of our Test Automation Framework such as 
+a.	programming language used,  
+b.	Test Base Class (Initializing WebDriver, Implicit Waits), 
+c.	How we separate Element locators and tests (Page Objects, Page Factory), 
+d.	Utility functions file, 
+e.	Property files, 
+f.	TestNG/Junit annotations, 
+g.	How we parameterize tests using Excel files, 
+h.	How we capture error screenshots, 
+i.	Generating reports(Extent Reports), 
+j.	Emailing reports, 
+k.	Version Control System used and Continues Integration Tool used.
