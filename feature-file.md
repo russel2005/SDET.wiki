@@ -18,3 +18,12 @@ public class RunAdHocCukes {
     @BeforeClass
     public static void init() {  System.setProperty("RTEID", "dev");}
 }
+
+**What approach you follow TDD vs BDD?**
+TDD (Test Driven Development)	                         |         BDD (Behavior Driven Development)
+--------------------------------------------------------------------------------------------------------------
+1) TDD focuses on how the functionality is implemented    | 1) BDD focuses on the behavior of an application for the end 
+                                                          |  user
+2)Tests in TDD can only be understood by people with      | 2) Tests in BDD can be understood by any person including the 
+ programming knowledge,                                   |   ones without any programming knowledge.
+                                    |
