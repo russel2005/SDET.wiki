@@ -20,10 +20,14 @@ public class RunAdHocCukes {
 }
 
 **What approach you follow TDD vs BDD?**
-TDD (Test Driven Development)	                         |         BDD (Behavior Driven Development)
---------------------------------------------------------------------------------------------------------------
-1) TDD focuses on how the functionality is implemented    | 1) BDD focuses on the behavior of an application for the end 
-                                                          |  user
-2)Tests in TDD can only be understood by people with      | 2) Tests in BDD can be understood by any person including the 
- programming knowledge,                                   |   ones without any programming knowledge.
-                                    |
+**TDD** (Test Driven Development)
+* 1) TDD focuses on how the functionality is implemented	                        
+* 2)Tests in TDD can only be understood by people with programming knowledge,   
+* 3) TDD results in improved quality of code, high test coverage and the code that is more reusable and flexible
+
+** BDD **(Behavior Driven Development)
+* 1) BDD focuses on the behavior of an application for the end user
+* 2) Tests in BDD can be understood by any person including the ones without any programming knowledge.
+* 3) BDD is an extension to TDD
+
+Note: Neither methodology is better than the other. It depends on the person and the project team to decide on which methodology to use
