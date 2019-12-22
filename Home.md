@@ -14,26 +14,29 @@
 1. I do have very good exposure in agile methodology with Scrum, project sprint, backlog, epic, user story, task, Kanban board for project management.
 1. Hands on experience Database backend testing with Oracle/sql server DB And check NoSQL database like Elasticsearch, MongoDB.
 
-What is your role responsibilities?
-Working as a Sr. Automation Engg, doing 60/40 % auto/manual testing.
+**What is your role responsibilities?**
+i'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, i'm using selenium webdriver with java language binding. i'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
+i also involved back-end automation activities. using rest assured, we had lots of backend services, lots of api are there, so we are responsible for that automation.
 Involved in sprint plan of the project
 Identified the test sets to be automated
 Analyzed user stories and develop Test scenarios and Test cases.
-Have you created any Framework?
-If you are a beginner: You can say “No, I didn’t get a chance to create a framework from scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
-If you are a beginner but have good knowledge of creating a framework: You can say “Yes, I have involved in developing framework along with other automation tester in my company.”
-If you are an experienced tester: You can say “I have contributed in developing framework.” or You can say “Yes, I have created framework from the scratch. There was no automation process in my previous company. I designed the framework from the scratch.”
 
-Can you explain the Framework which you have used in your Selenium Project?
-We need to specify in and out of our Test Automation Framework such as 
-a.	programming language used,  
-b.	Test Base Class (Initializing WebDriver, Implicit Waits), 
-c.	How we separate Element locators and tests (Page Objects, Page Factory), 
-d.	Utility functions file, 
-e.	Property files, 
-f.	TestNG/Junit annotations, 
-g.	How we parameterize tests using Excel files, 
-h.	How we capture error screenshots, 
-i.	Generating reports(Extent Reports), 
-j.	Emailing reports, 
-k.	Version Control System used and Continues Integration Tool used.
+**Have you created any Framework?**
+**for beginner:** You can say “No, I didn’t get a chance to create a framework from scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
+If you are a beginner but have good knowledge of creating a framework: You can say “Yes, I have involved in developing framework along with other automation tester in my company.”
+
+**for an experienced tester:** You can say “I have contributed in developing framework.” or You can say “Yes, I have created framework from the scratch. There was no automation process in my previous company. I designed the framework from the scratch.”
+
+**Can you explain the Framework which you have used in your Selenium Project?**
+We need to specify in and out of our Test Automation Framework such as:
+* a.	programming language used,  
+* b.	Test Base Class (Initializing WebDriver, Implicit Waits), 
+* c.	How we separate Element locators and tests (Page Objects, Page Factory), 
+* d.	Utility functions file, 
+* e.	Property files, 
+* f.	TestNG/Junit annotations, 
+* g.	How we parameterize tests using Excel files, 
+* h.	How we capture error screenshots, 
+* i.	Generating reports(Extent Reports), 
+* j.	Emailing reports, 
+* k.	Version Control System used and Continues Integration Tool used.
