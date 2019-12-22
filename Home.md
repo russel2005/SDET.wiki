@@ -1,12 +1,17 @@
 
 **Tell me about yourself:**
-1. I’m having around __yrs of QA experience. Last __ yrs totally involved automation activities but It’s not like I’m not involved any functional/manual testing. I would say 60/40 % automation/manual testing have done.
-1. I’m pretty much familiar/comfortable all manual testing activities also STLC, Defect life cycle, creating test cases, test scenario, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports.
-1. I do have good Exposure with selenium TestNG/BDD cucumber framework with java and familiar with all OOPS concept. Also familiar & hands-on experience to create feature file from legacy testcases.
+1. Hi This is ------ here, I’m having around __yrs of QA experience. Last __ yrs totally involved automation activities but It’s not like I’m not involved in any functional/manual testing. I would say 60/40 % automation/manual testing have done.
+1. i'm pretty much comfortable with open source, as well as licensed based technology also. 
+1. i'm having very good exposure with selenium, Jmeter, API testing with Postman, SoupUI, Rest Assured.
+1. i'm having very good exposure Designing the framework from scratch as well as working on an existing framework.
+1. i'm pretty much comfortable with different automation approaches like data-driven, keyword driven and hybrid framework. very good exposure on Page object model also respects to selenium.
+1. my most preferred language is JAVA always but also I do have basic knowledge JS, Python with selenium web-driver.
+1. I'm pretty much comfortable with selenium Grid as well.
+1. i do have very good exposure and hands-on experience with TDD frameworks like junit/TestNG, and BDD framework tools like Cucumber.
 1. I do have hands-on experience with Maven build tool and CI tools like Jenkins, Bamboo. Bitbucket & Git as a code management tool.
-1. I do have very good exposure in agile methodology with Scrum, project sprint, user story, task, epic, backlog, Kanban board for project management.
-1. API testing with Soup UI, Postman & Rest Assured. And check NoSQL database like Elasticsearch, MongoDB
-1. Hands on experience Database backend testing with Oracle/sql server DB
+1. I’m pretty much familiar/comfortable all manual testing activities also STLC, Defect life cycle, creating test cases, test scenarios, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports. hands-on experience to create a feature file from legacy testcases.
+1. I do have very good exposure in agile methodology with Scrum, project sprint, backlog, epic, user story, task, Kanban board for project management.
+1. Hands on experience Database backend testing with Oracle/sql server DB And check NoSQL database like Elasticsearch, MongoDB
 
 What is your role responsibilities?
 Working as a Sr. Automation Engg, doing 60/40 % auto/manual testing.
