@@ -258,7 +258,7 @@ else if(httpConn.getResponseCode() == 404){ syso(urlLink + httpConn.getResponseM
 catch(Exception e){}
 }}
 
-**Expert in Xpath:**
+**27) Expert in Xpath:**
 `https://freecrm.com/`
 <span>free</span>
 1)	//span[text()='free']
@@ -288,4 +288,20 @@ catch(Exception e){}
 
 
 `//a[test()='test2 test2']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']`
+
+
+28) challenges faced using selenium and how to solve them?
+* image/text overlapping issues
+* deal with Captcha, Barcode form
+* doesn't support any non-web based popup, windows,applet applications, Flash, Silverlight.
+
+**difficult to handle:**
+* dynamic objects
+* works with frames,
+* Ajax components,
+* timeout resulting from synchronization problem-solve with JS executor.
+* Cross-browser testing issues.
+
+
+
 
