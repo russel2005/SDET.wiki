@@ -12,20 +12,20 @@
 1. I do have hands-on experience with Maven build tool and CI tools like Jenkins, Bamboo. Bitbucket & Git as a code management tool.
 1. I’m pretty much familiar/comfortable all manual testing activities also STLC, Defect life cycle, creating test cases, test scenarios, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports. hands-on experience to create a feature file from legacy testcases.
 1. I do have very good exposure in agile methodology with Scrum, project sprint, backlog, epic, user story, task, Kanban board for project management.
-1. Hands on experience Database backend testing with Oracle/sql server DB And check NoSQL database like Elasticsearch, MongoDB.
+1. Hands-on experience Database backend testing with Oracle/SQL server DB And check NoSQL database like Elasticsearch, MongoDB.
 
 **What is your role responsibilities?**
-i'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, i'm using selenium webdriver with java language binding. i'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
-i also involved back-end automation activities. using rest assured, we had lots of backend services, lots of api are there, so we are responsible for that automation.
+I'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, i'm using selenium webdriver with java language binding. i'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
+I also involved back-end automation activities. using rest assured, we had lots of backend services, lots of API are there, so we are responsible for that automation.
 Involved in sprint plan of the project
 Identified the test sets to be automated
 Analyzed user stories and develop Test scenarios and Test cases.
 
 **Have you created any Framework?**
-**for beginner:** You can say “No, I didn’t get a chance to create a framework from scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
-If you are a beginner but have good knowledge of creating a framework: You can say “Yes, I have involved in developing framework along with other automation tester in my company.”
+**for a beginner:** You can say “No, I didn’t get a chance to create a framework from scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
+If you are a beginner but have good knowledge of creating a framework: You can say “Yes, I have involved in developing framework along with other automation testers in my company.”
 
-**for an experienced tester:** You can say “I have contributed in developing framework.” or You can say “Yes, I have created framework from the scratch. There was no automation process in my previous company. I designed the framework from the scratch.”
+**for an experienced tester:** You can say “I have contributed in developing framework.” or You can say “Yes, I have created a framework from the scratch. There was no automation process in my previous company. I designed the framework from scratch.”
 
 **Can you explain the Framework which you have used in your Selenium Project?**
 We need to specify in and out of our Test Automation Framework such as:
@@ -40,3 +40,16 @@ We need to specify in and out of our Test Automation Framework such as:
 * i.	Generating reports(Extent Reports), 
 * j.	Emailing reports, 
 * k.	Version Control System used and Continues Integration Tool used.
+
+
+Why do you want to join this company?
+Because i can lean lot of things from you, and i believe you are doing amazing work over there, definitely i want to be a part of team, so we can both work together and achieve the goal.
+
+How do you update yourself?
+i do follow lots of youtube channels, blogs, a lot of git repository follow. 
+
+
+
+
+
+
