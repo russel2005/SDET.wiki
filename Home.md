@@ -8,9 +8,9 @@
 1.  very good exposure on Page object model also respects selenium.
 1. my most preferred language is JAVA always but also I do have basic knowledge JS, Python with selenium web-driver.
 1. I'm pretty much comfortable with selenium Grid as well.
-1. I do have very good exposure and hands-on experience with TDD frameworks like junit/TestNG, and BDD framework tools like Cucumber.
+1. I do have very good exposure and hands-on experience with TDD frameworks like Junit/TestNG, and BDD framework tools like Cucumber.
 1. I do have hands-on experience with Maven build tool and CI tools like Jenkins, Bamboo. Bitbucket & Git as a code management tool.
-1. I’m pretty much familiar/comfortable all manual testing activities also STLC, Defect life cycle, creating test cases, test scenarios, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports. hands-on experience to create a feature file from legacy testcases.
+1. I’m pretty much familiar/comfortable with all manual testing activities also STLC, Defect life cycle, creating test cases, test scenarios, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports. hands-on experience to create a feature file from legacy testcases. validates Production deployment changes and reports om issues found.
 1. I do have very good exposure in agile methodology with Scrum, project sprint, backlog, epic, user story, task, Kanban board for project management.
 1. Hands-on experience Database backend testing with Oracle/SQL server DB And check NoSQL database like Elasticsearch, MongoDB.
 
