@@ -13,11 +13,12 @@
 1. I’m pretty much familiar/comfortable with all manual testing activities also STLC, Defect life cycle, creating test cases, test scenarios, design test plan, test strategy, testing reports with Coverage = attempt/available, quality=pass/p+f, compose = coverage*quality. Defect reports. hands-on experience to create a feature file from legacy testcases. validates Production deployment changes and reports om issues found.
 1. I do have very good exposure in agile methodology with Scrum, project sprint, backlog, epic, user story, task, Kanban board for project management.
 1. Hands-on experience Database backend testing with Oracle/SQL server DB And check NoSQL database like Elasticsearch, MongoDB.
+1. Perform thorough manual and automated testing for newly developed features, as well as new customer data integrations, ensuring that all requirements and acceptance criteria are met.
 
 **What is your role responsibilities?**
-I'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, i'm using selenium webdriver with java language binding. i'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
-I also involved back-end automation activities. using rest assured, we had lots of backend services, lots of API are there, so we are responsible for that automation.
-Involved in sprint plan of the project
+I'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, i'm using selenium webdriver with java language binding. I'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
+I also involved in back-end automation activities. using rest assured, we had lots of backend services, lots of API are there, so we are responsible for that automation.
+Involved in the sprint plan of the project
 Identified the test sets to be automated
 Analyzed user stories and develop Test scenarios and Test cases.
 
