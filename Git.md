@@ -55,11 +55,13 @@ Switching between the branches ( If your workspace is master)
 git checkout feature/add-main-page
 // switching back to maste branchgit checkout master
 Revert the committed changes.
+note: git revert can only be run at a commit level scope and has no file level functionality.
 git revert f5c5cac0033439c17ebf905d4391dc0705dbd5f1
 Run git log first, it will display the list of committed changes then do the revert.f5c5cac0033439c17ebf905d4391dc0705dbd5f1 - each commit creates the unique commit id
 Reset the committed changes.
 git reset f5c5cac0033439c17ebf905d4391dc0705dbd5f1
 Run git log first, it will display the list of committed changes then do the reset.
+`link: https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting`
 Deleting local and remote branch
 git branch -d branch_name
 git branch -D branch_name
