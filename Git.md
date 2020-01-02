@@ -2,15 +2,28 @@ Check out master branch and create your own branch to write code.
 Steps:
 1. 1)Create a Branch in Github
 1. 2) pull branch by git command
-* $ git pull origin DealsPageBranch
-* $ git branch     , here you will see that master branch selected
-* $ git checkout DealsPageBranch
-* $ git branch     , here you will see that your branch name selected/pointing
+* `$ git pull origin DealsPageBranch`
+* `$ git branch`     , here you will see that master branch selected
+* `$ git checkout DealsPageBranch`
+* `$ git branch`     , here you will see that your branch name selected/pointing
 1. 3) modify any file or added new file in to the project,
 * `$ git status`
 * `$ git add src/main/java/com/qa/pages/DealsPage.java`
+* `$ git status`   , it will show the green color that you added the file
+* `$ git commit -m "added deals page code"`
+* `$ git push origin DealsPageBranch`
+1. 4) create PULL request ( after commit the code and push the code into the checkout branch).
+   *  a) click "New pull request" in github repository.
+   *  b) add the review comments for reviewer, like: added deals page code, added a constructor.
+   *  c) click "Create pull request"
+   *  d) reviewer will review and approve
+   *  e) click "Merge pull request" 
+*          i)  crate a merge commit
+*          ii) Squash and merge
+*          iii)Rebase and merge
+   *  f) Click "Confirm merge"
 
-Cloning remote repository. Navigate to the workspace where do you want to clone the project.
+Cloning remote repository. Navigate to the work-space where do you want to clone the project.
 git init// git-init - Create an empty Git repository or reinitialize an existing onegit clone https://github.com/libgit2/libgit2.git// Clone the entire remote respository to local repository
 To know the status of the files in each step.
 git status
