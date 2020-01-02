@@ -18,9 +18,9 @@ Steps:
    *  c) click "Create pull request"
    *  d) reviewer will review and approve
    *  e) click "Merge pull request" 
-1. 1. i)   crate a merge commit
-1. 1. ii)  Squash and merge
-1. 1. iii) Rebase and merge
+*          i) Crate a merge commit
+*         ii) Squash and merge
+*        iii) Rebase and merge
    *  f) Click "Confirm merge"
 
 Cloning remote repository. Navigate to the work-space where do you want to clone the project.
