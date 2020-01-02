@@ -1,11 +1,14 @@
 Check out master branch and create your own branch to write code.
 Steps:
-1)Create a Branch in Github
-2) pull branch by git command
+1. 1)Create a Branch in Github
+1. 2) pull branch by git command
 * $ git pull origin DealsPageBranch
 * $ git branch     , here you will see that master branch selected
 * $ git checkout DealsPageBranch
 * $ git branch     , here you will see that your branch name selected/pointing
+1. 3) modify any file or added new file in to the project,
+* `$ git status`
+* `$ git add src/main/java/com/qa/pages/DealsPage.java`
 
 Cloning remote repository. Navigate to the workspace where do you want to clone the project.
 git init// git-init - Create an empty Git repository or reinitialize an existing onegit clone https://github.com/libgit2/libgit2.git// Clone the entire remote respository to local repository
