@@ -1,0 +1,50 @@
+Check out master branch and create your own branch to write code.
+Steps:
+1)Create a Branch in Github
+2) pull branch by git command
+`$ git pull origin DealsPageBranch`
+`$ git branch     , here you will see that master branch selected`
+`$ git checkout DealsPageBranch`
+`$ git branch  `  , here you will see that your branch name selected/pointing
+
+Cloning remote repository. Navigate to the workspace where do you want to clone the project.
+git init// git-init - Create an empty Git repository or reinitialize an existing onegit clone https://github.com/libgit2/libgit2.git// Clone the entire remote respository to local repository
+To know the status of the files in each step.
+git status
+Revert the changes in the local before staging the files.
+git stash
+List the commits
+git log 
+git log --oneline ( Displays the commits in one line)
+git log --graph ( Displays the commits as a graph)
+Stage the changes
+git add . 
+git add -A
+git add *.java ( Adds only java files)
+Commit the files in the local repository.
+git commit -m "my first change""my first change" - git commit message
+Stage and commit the files in a single command
+git commit -a -m "my second change"
+Push the changes to a remote repository
+git push origin feature/add-landing-page
+"add-landing-page" - Name of the branch
+Fetching the changes/Branches to the local git repository
+git fetch
+Pulling the changes from the remote repository and merging to the local workspace
+git pull
+Pulling the changes from the master branch and merging to the local branch
+git pull origin master
+Let's assume that currently you are working on branch called feature/add-landing-page
+Switching between the branches ( If your workspace is master)
+git checkout feature/add-main-page
+// switching back to maste branchgit checkout master
+Revert the committed changes.
+git revert f5c5cac0033439c17ebf905d4391dc0705dbd5f1
+Run git log first, it will display the list of committed changes then do the revert.f5c5cac0033439c17ebf905d4391dc0705dbd5f1 - each commit creates the unique commit id
+Reset the committed changes.
+git reset f5c5cac0033439c17ebf905d4391dc0705dbd5f1
+Run git log first, it will display the list of committed changes then do the reset.
+Deleting local and remote branch
+git branch -d branch_name
+git branch -D branch_name
+// Deleting local branchgit push <remote_name> --delete <branch_name>git push <remote_name> :<branch_name>// Deleting remote branch
