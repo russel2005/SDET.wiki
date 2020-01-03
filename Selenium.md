@@ -230,47 +230,47 @@ two most commonly used network protocols is HTTP and HTTPS.
 *     `String URL = "http://" + username + ":" + password + "@" + "website link";`
 *     `driver.get(URL);`    
 * `}`
-Using selenium’s profile:
-FirefoxProfile FF = new FirefoxProfile();
-FF.setPreference("network.http.phishy-userpass-length", 255);
-driver = new FirefoxDriver(FF);
-driver.get("http://user:pass@www.targetsite.com/");
-Handle SSL in chrome with DesiredCapabilities instance:
-DesiredCapabilities set_ssl = DesiredCapabilities.chrome();
-set_ssl.setCapability (CapabilityType.ACCEPT_SSL_CERTS, true);
-WebDriver driver = new ChromeDriver (set_ssl);
-26)	How to find broken link?
+* **Using selenium’s profile:**
+* FirefoxProfile FF = new FirefoxProfile();
+* FF.setPreference("network.http.phishy-userpass-length", 255);
+* driver = new FirefoxDriver(FF);
+* driver.get("http://user:pass@www.targetsite.com/");
+**Handle SSL in chrome with DesiredCapabilities instance:**
+* DesiredCapabilities set_ssl = DesiredCapabilities.chrome();
+* set_ssl.setCapability (CapabilityType.ACCEPT_SSL_CERTS, true);
+* WebDriver driver = new ChromeDriver (set_ssl);
+### 26)	How to find broken link?
 https://www.softwaretestingmaterial.com/broken-links-using-selenium/
 WebDriver commands and reads the status of each href link with the help of HttpURLConnection class.
-List<WebElement> links = driver.findElements(By.tagName(“a”));
-For(int i=0; i<links.size(); i++){
-WebElement ele = links.get(i);
-String url = ele.getAttribute(“href”);
-verifyLink(url);  
-public static void verifyLink(String urlLink){
-try{
-	URL link = new URL(urlLink)
-	HttpURLConnection httpConn = (HttpURLConnection)link.openConnection();
-httpConn.setConnectioTimeout(2000);
-httpConn.connect();
-if(httpConn.getResponseCode() == 200){ syso(urlLink + httpConn.getResponseMessage());}
-else if(httpConn.getResponseCode() == 404){ syso(urlLink + httpConn.getResponseMessage());}
-catch(Exception e){}
-}}
+* `List<WebElement> links = driver.findElements(By.tagName(“a”));`
+* `for(int i=0; i<links.size(); i++){`
+* `WebElement ele = links.get(i);`
+* `String url = ele.getAttribute(“href”);`
+* `verifyLink(url);`  
+* `public static void verifyLink(String urlLink){`
+* `try{`
+* 	`URL link = new URL(urlLink);`
+* 	`HttpURLConnection httpConn = (HttpURLConnection)link.openConnection();`
+* `httpConn.setConnectioTimeout(2000);`
+* `httpConn.connect();`
+* `if(httpConn.getResponseCode() == 200){ syso(urlLink + httpConn.getResponseMessage());}`
+* `else if(httpConn.getResponseCode() == 404){ syso(urlLink + httpConn.getResponseMessage());}`
+* `catch(Exception e){}`
+* `}}`
 
-**27) Expert in Xpath:**
-`https://freecrm.com/`
-<span>free</span>
-1)	//span[text()='free']
-2)	//span[contains(text(),'free')] –recomemded
-<button type="button" data-dismiss="modal" class="close">×</button>
-3)	//button[@type='button' and @class='close']
-`https://v4-alpha.getbootstrap.com/components/dropdowns/`
-4) `//button            1 of 37`
+### 27) Expert in **Xpath**:
+* `https://freecrm.com/`
+**1) <span>free</span>**
+1. `//span[text()='free']`
+1. `//span[contains(text(),'free')]` –recomemded
+**<button type="button" data-dismiss="modal" class="close">×</button>**
+1. //button[@type='button' and @class='close']
+* `https://v4-alpha.getbootstrap.com/components/dropdowns/`
+1. `//button            1 of 37`
 
-`<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Dropdown button </button>`
+* `<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Dropdown button </button>`
 
-`//button[@class='btn btn-secondary dropdown-toogle']`
+1. `//button[@class='btn btn-secondary dropdown-toogle']`
 ###
 <div class ="dropdown">
    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-goggle="dropdown" aria-haspopup="true" aria-expanded="false">
