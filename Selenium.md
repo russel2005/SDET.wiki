@@ -271,12 +271,12 @@ WebDriver commands and reads the status of each href link with the help of HttpU
 * `<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Dropdown button </button>`
 
 1. `//button[@class='btn btn-secondary dropdown-toogle']`
-###
-<div class ="dropdown">
-   <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-goggle="dropdown" aria-haspopup="true" aria-expanded="false">
-`//div[@class='dropdown']//button[@class='btn btn-secondary dropdown-toggle' and @id='dropdownMenuButton']`
+
+* `<div class ="dropdown">`
+*    `<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-goggle="dropdown" aria-haspopup="true" aria-expanded="false">`
+1. `//div[@class='dropdown']//button[@class='btn btn-secondary dropdown-toggle' and @id='dropdownMenuButton']`
  
-5) xpath with parent::, prededing-sibling::
+**5) xpath with parent::, prededing-sibling::**
 `<tr>_</tr>`
 `<tr>`
    `<td class="datalistrow">`
@@ -290,7 +290,7 @@ WebDriver commands and reads the status of each href link with the help of HttpU
 `//a[test()='test2 test2']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']`
 
 
-28) challenges faced using selenium and how to solve them?
+### 28) challenges faced using selenium and how to solve them?
 * image/text overlapping issues
 * deal with Captcha, Barcode form
 * doesn't support any non-web based popup, windows,applet applications, Flash, Silverlight.
@@ -302,6 +302,27 @@ WebDriver commands and reads the status of each href link with the help of HttpU
 * timeout resulting from synchronization problem-solve with JS executor.
 * Cross-browser testing issues.
 
+### 29)	Where you have applied OOPS Concept in Automation Framework?
+we will discuss how and where we applied following OOPs concepts in an Automation Framework.
+ABSTRACTION: In Page Object Model design pattern, we write locators (such as id, name, xpath etc.,) in a Page Class. We utilize these locators in tests but we can’t see these locators in the tests. Literally we hide the locators from the tests.
+
+* **INTERFACE:** Basic statement we all know in Selenium is WebDriver driver = new FirefoxDriver();
+
+WebDriver itself is an Interface. So based on the above statement WebDriver driver = new FirefoxDriver(); we are initializing Firefox browser using Selenium WebDriver. It means we are creating a reference variable (driver) of the interface (WebDriver) and creating an Object. Here WebDriver is an Interface as mentioned earlier and FirefoxDriver is a class.
+
+* **INHERITANCE:** We create a Base Class in the Framework to initialize WebDriver interface, WebDriver waits, Property files, Excels, etc., in the Base Class.
+We extend the Base Class in other classes such as Tests and Utility Class. Extending one class into other class is known as Inheritance.
+
+* **POLYMORPHISM**
+* **METHOD OVERLOADING:** We use implicit wait in Selenium. Implicit wait is an example of overloading. In **Implicit wait** we use different time stamps such as `SECONDS`, `MINUTES`, `HOURS` etc.;
+
+A class having multiple methods with same name but different parameters is called Method Overloading
+* **METHOD OVERRIDING:** We use a method which was already implemented in another class by changing its parameters. To understand this you need to understand Overriding in Java.
+
+Declaring a method in child class which is already present in the parent class is called Method Overriding. Examples are get and navigate methods of different drivers in Selenium.
+
+* **ENCAPSULATION:** All the classes in a framework are an example of Encapsulation. In POM classes, we declare the data members using `@FindBy` and initialization of data members will be done using Constructor to utilize those in methods.
+Encapsulation is a mechanism of binding code and data together in a single unit.
 
 
 
