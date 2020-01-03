@@ -24,32 +24,33 @@ Steps:
    *  f) Click "Confirm merge"
 
 Cloning remote repository. Navigate to the work-space where do you want to clone the project.
-git init// git-init - Create an empty Git repository or reinitialize an existing onegit clone https://github.com/libgit2/libgit2.git// Clone the entire remote respository to local repository
+1. `git init` // git-init - Create an empty Git repository or reinitialize an existing one. 
+1. `git clone https://github.com/libgit2/libgit2.git`// Clone the entire remote respository to local repository
 To know the status of the files in each step.
-git status
-Revert the changes in the local before staging the files.
-git stash
-List the commits
-git log 
-git log --oneline ( Displays the commits in one line)
-git log --graph ( Displays the commits as a graph)
-Stage the changes
-git add . 
-git add -A
-git add *.java ( Adds only java files)
-Commit the files in the local repository.
-git commit -m "my first change""my first change" - git commit message
-Stage and commit the files in a single command
-git commit -a -m "my second change"
-Push the changes to a remote repository
-git push origin feature/add-landing-page
+1. `git status`
+**Revert the changes in the local before staging the files.**
+1. `git stash`
+**List the commits**
+* `git log` 
+* `git log --oneline` ( Displays the commits in one line)
+* `git log --graph` ( Displays the commits as a graph)
+**Stage the changes**
+1. `git add . `
+1. `git add -A`
+1. `git add *.java` ( Adds only java files)
+**Commit the files in the local repository.**
+* `git commit -m "my first change"`"my first change" - git commit message
+**Stage and commit the files in a single command**
+1. `git commit -a -m "my second change"`
+**Push the changes to a remote repository**
+1. `git push origin feature/add-landing-page`
 "add-landing-page" - Name of the branch
-Fetching the changes/Branches to the local git repository
-git fetch
-Pulling the changes from the remote repository and merging to the local workspace
-git pull
-Pulling the changes from the master branch and merging to the local branch
-git pull origin master
+**Fetching the changes/Branches to the local git repository**
+1. `git fetch`
+**Pulling the changes from the remote repository and merging to the local workspace**
+1. `git pull`
+**Pulling the changes from the master branch and merging to the local branch**
+1. `git pull origin master`
 Let's assume that currently you are working on branch called feature/add-landing-page
 Switching between the branches ( If your workspace is master)
 git checkout feature/add-main-page
