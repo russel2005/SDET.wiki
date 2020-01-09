@@ -1,3 +1,7 @@
+What is Git and GitHub?
+**Git**= is local repository.
+**GitHub **= is remote repository.
+
 Check out master branch and create your own branch to write code.
 Steps:
 1. 1) **Create a Branch in Github**
