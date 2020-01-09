@@ -1,6 +1,7 @@
 What is Git and GitHub?
 **Git**= is local repository.
 **GitHub**= is remote repository.
+Git is a tool and GitHub is the service to use it.
 
 Check out master branch and create your own branch to write code.
 Steps:
