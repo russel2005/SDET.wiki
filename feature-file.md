@@ -31,3 +31,17 @@ The feature file contains the Gherkin source.
 * 3) BDD is an extension to TDD
 
 Note: Neither methodology is better than the other. It depends on the person and the project team to decide on which methodology to use
+
+
+**Scenario outline:** test factorial number with calculator
+Given I have entered <input> into the calculator
+When I press <button>
+Then the result should be <output> on the screen
+
+Examples:
+|input|button    |output|
+| 0   |factorial |1     |
+| 1   |factorial |1     |
+| 2   |factorial |2     |
+| 3   |factorial |6     |
+| 4   |factorial |24    |
