@@ -34,9 +34,9 @@ Note: Neither methodology is better than the other. It depends on the person and
 
 
 **Scenario outline:** test factorial number with calculator
-* Given I have entered <input> into the calculator
-* When I press <button>
-* Then the result should be <output> on the screen
+* Given I have entered `<input>` into the calculator
+* When I press `<button>`
+* Then the result should be `<output>` on the screen
 
 * Examples:
 *  `|input|button    |output|`
