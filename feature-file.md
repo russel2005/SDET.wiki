@@ -39,9 +39,9 @@ Note: Neither methodology is better than the other. It depends on the person and
 * Then the result should be <output> on the screen
 
 * Examples:
-* |input|button    |output|
-* | 0   |factorial |1     |
-* | 1   |factorial |1     |
-* | 2   |factorial |2     |
-* | 3   |factorial |6     |
-* | 4   |factorial |24    |
+*  `|input|button    |output|`
+*  `| 0   |factorial |1     |`
+*  `| 1   |factorial |1     |`
+*  `| 2   |factorial |2     |`
+*  `| 3   |factorial |6     |`
+*  `| 4   |factorial |24    |`
