@@ -7,13 +7,11 @@ C:>set classpath=c:\folder\mysql-connector-java-5.0.8-bin.jar;
 *    `try{  `
 *  	`//ORACLE`
 * `Class.forName("oracle.jdbc.driver.OracleDriver");  `
-* 	`Connection con=DriverManager.getConnection(`
-* 	`"jdbc:oracle:thin:@localhost:1521:xe","system","oracle");    `
+* 	`Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:xe","system","oracle"); `
 
 * 	`//MySQL`
 * `Class.forName("com.mysql.jdbc.Driver");  `
-* `Connection con=DriverManager.getConnection(  `
-* `"jdbc:mysql://localhost:3306/sonoo","root","root");  `
+* `Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/sonoo","root","root");  `
 
 * 	`Statement stmt=con.createStatement();  `
 * 	`ResultSet rs=stmt.executeQuery("select * from emp");  `
@@ -28,7 +26,7 @@ C:>set classpath=c:\folder\mysql-connector-java-5.0.8-bin.jar;
 * 	`}`
 * `Date date = Calendar.getInstance().getTime();  `
 * `DateFormat dateFormat = new SimpleDateFormat("yyyy-mm-dd hh:mm:ss");`
-* 	`System.out.print(sdf.format(date));// format the date using the specified pattern`
+* 	`System.out.print(sdf.format(date));`// format the date using the specified pattern
 
 * `con.close();  `
 *         `}catch(Exception e){ System.out.println(e);}  `
