@@ -17,13 +17,14 @@
 * b.	`Runtime` polymorphism (`Dynamic binding`)     **`Method overriding`**
 * **method overloading:** a class having multiple methods with same name but different parameters.
 * **method Overriding:** is a feature that allows a subclass/child class to provide a specific implementation of a method that is already provided by one of its super/parent classes.
-* ### 3)	What is Inheritance? The ability to reuse code is the main advantage of inheritance. Java doesn’t have multiple inheritance.
-* **4)	What is Abstract method?**
-Method that is declared without an implementation. An abstract class can have both “Abstract” methods and “non-abstract” methods that are a
-* **5)	What is Encapsulation?**
-Encapsulation in Java is a mechanism of wrapping the data (variables) and code acting on the data (methods) together as a single unit. ... Declare the variables of a class as private. Provide public setter and getter methods to modify and view the variables values.
-* **6)	What do mean by interface?**
-Multiple inheritance can’t be achieved in java. To overcome this problem interface concept is introduced. Ex.
+### 3)	What is Inheritance? 
+The ability to reuse code is the main advantage of inheritance. Java doesn’t have multiple inheritance.
+### 4)	What is Abstract method?
+* Method that is declared without an implementation. An abstract class can have both “Abstract” methods and “non-abstract” methods that are a
+### 5)	What is Encapsulation?
+* Encapsulation in Java is a mechanism of wrapping the data (variables) and code acting on the data (methods) together as a single unit. ... Declare the variables of a class as private. Provide public setter and getter methods to modify and view the variables values.
+### 6)	What do mean by interface?
+* Multiple inheritance can’t be achieved in java. To overcome this problem interface concept is introduced. Ex.
 * `Public abstract interface IManupulation{`
 * `Public abstract void add();`
 * `Public abstract void subtract();}`
