@@ -95,7 +95,7 @@ The ability to reuse code is the main advantage of inheritance. Java doesn’t h
 * **TreeSet**
 1. elements placed in natural ascending order, Use: want to sort the elements according to some comparative.
 1. compare(), compareTo() methods to compare	
-1. doen’t alow, it throws NullPointerException.
+1. Null doen’t alow, it throws NullPointerException.
 
 ### 7)Singleton Design Pattern: // constructor as private, private static instance/obj
 * `Class Singleton {`
