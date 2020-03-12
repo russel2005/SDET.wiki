@@ -17,6 +17,9 @@
 * b.	`Runtime` polymorphism (`Dynamic binding`)     **`Method overriding`**
 * **method overloading:** a class having multiple methods with same name but different parameters.
 * **method Overriding:** is a feature that allows a subclass/child class to provide a specific implementation of a method that is already provided by one of its super/parent classes.
+
+* url: `https://www.softwaretestingmaterial.com/method-overloading-in-java/`
+* url: `https://www.softwaretestingmaterial.com/method-overriding-in-java/`
 ### 3)	What is Inheritance? 
 The ability to reuse code is the main advantage of inheritance. Java doesn’t have multiple inheritance.
 ### 4)	What is Abstract method?
