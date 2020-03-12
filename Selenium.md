@@ -213,8 +213,22 @@ Selenium provides an out-of-the-box capability called TakeScreenShot interface. 
 
 ### 22)	What is a hub in Selenium Grid?
 * A hub is a server or a central point that controls the test executions on different machines.
+# 1)	Setup HUB or run, 
+* `java -jar selenium-server-standalone-2.53.0.jar -role hub   > default port will be 4444`
+* `java -jar selenium-server-standalone-2.53.0.jar -role hub -port 8888 > port user defined`
+
 ### 23)	What is a node in Selenium Grid?
 * Node is the machine which is attached to the hub. There can be multiple nodes in Selenium Grid
+# 2)	Setup the first Node and register it to the Hub just created. We name it as N1. They are all located in localhost.
+* `java -jar selenium-server-standalone-2.53.0.jar -role node -hub ttp://localhost:8888/grid/register`
+# 3)	Setup the second Node and register it to the Hub just created. We name it as N2. They are all located in localhost also. N2 will listen on port 6666, and execute google chrome only.
+* `java -jar selenium-server-standalone-2.53.0.jar -role node -hub http://localhost:8888/grid/register -port 6666 -Dwebdriver.chrome.driver=C:\WorkSpace\chromedriver.exe -browser browserName=chrome, maxInstances=5, platform=VISTA`
+
+### Register selenium grid node1
+* `java -jar selenium-server-standalone-2.52.0.jar -role node -Dwebdriver.ie.driver= "D:/IEDriverServer.exe" -Dwebdriver.chrome.driver="D:/chromedriver.exe" -hub http://localhost:4444/grid/register -port 5566 -browser browserName=firefox, maxInstances=2 -browser browserName=chrome,maxInstances=2 -maxSession 2`
+### Register selenium grid node2
+* `java -jar selenium-server-standalone-2.52.0.jar -role node -Dwebdriver.ie.driver= "D:/IEDriverServer.exe" -Dwebdriver.chrome.driver="D:/chromedriver.exe" -hub http://localhost:4444/grid/register -port 5567 -browser browserName=firefox, maxInstances=2 -browser browserName=chrome,maxInstances=2 -maxSession 2`
+
 ### 24)	How to take screenshot with AShot 1.5.4 jar ?
 // screen will be scrolled and captured
 * `Screenshot screenshot = new AShot().shootingStrategy(ShootingStrategies.viewportPasting(100)).takeScreenshot(driver);`
