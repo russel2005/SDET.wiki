@@ -24,7 +24,7 @@ command line option to force cucumber to "execute all features", e.g. using some
 
 POM.XML> default maven-surefire-plugin, make sure update to the latest to support new features like pattern matching, or run a single test method.
 
-`--------------------`
+* `--------------------`
 `<build>`
         `<plugins>`
 
@@ -36,4 +36,4 @@ POM.XML> default maven-surefire-plugin, make sure update to the latest to suppor
 
         `</plugins>`
     `</build>`
-`--------------------`
+* `--------------------`
