@@ -276,7 +276,7 @@ WebDriver commands and reads the status of each href link with the help of HttpU
 *    `<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-goggle="dropdown" aria-haspopup="true" aria-expanded="false">`
 1. `//div[@class='dropdown']//button[@class='btn btn-secondary dropdown-toggle' and @id='dropdownMenuButton']`
  
-**5) xpath with parent::, prededing-sibling::**
+**5) xpath with parent::, preceding-sibling::**
 `<tr>_</tr>`
 `<tr>`
    `<td class="datalistrow">`
@@ -303,7 +303,7 @@ WebDriver commands and reads the status of each href link with the help of HttpU
 * Cross-browser testing issues.
 
 ### 29)	Where you have applied OOPS Concept in Automation Framework?
-we will discuss how and where we applied following OOPs concepts in an Automation Framework.
+we will discuss how and where we applied following OOP's concepts in an Automation Framework.
 ABSTRACTION: In Page Object Model design pattern, we write locators (such as id, name, xpath etc.,) in a Page Class. We utilize these locators in tests but we can’t see these locators in the tests. Literally we hide the locators from the tests.
 
 * **INTERFACE:** Basic statement we all know in Selenium is WebDriver driver = new FirefoxDriver();
