@@ -38,3 +38,12 @@ POM.XML> default maven-surefire-plugin, make sure update to the latest to suppor
         `</plugins>`
     `</build>`
 * `--------------------`
+
+Maven Command  for cucumber feature
+Running a Scenario form command line:
+* `mvn test –Dcucumber.options=”src/test/resources/functionalTests/End2End_Tests.feature:5”`
+Note: In the preceding code, “5” is the Feature file line number where a Scenario starts.
+Running Scenarios using Tags form command line
+* `mvn test -Dcucumber.options=--tags @Smoke`
+Passing multiple parameter at once
+* `mvn test -Dcucumber.options=” src/test/resources/functionalTests/End2End_Tests.feature” -Dcucumber.options=”--tags @Smoke”`
