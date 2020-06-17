@@ -1,9 +1,9 @@
 ### API: REST vs SOAP
-###SOAP(simple object access protocol): for financial service, payment gateways, telecom service, 
+### SOAP(simple object access protocol): for financial service, payment gateways, telecom service, 
 *	only allows XML, SOAP can work any application layer protocol, like HTML, SMTP, TCP, or UDP. 
 *	API calls can’t be cached & high security, confidential data being passed
 *	XML file consist 1) Envelope(required), 2)Header(optional), 3)Body(required), 4)Fault(optional)
-###REST(Representational State Transfer): public API’s for web services, mobile services, social networks
+### REST(Representational State Transfer): public API’s for web services, mobile services, social networks
 *	architecture allows API to deliver data in multiple formats like text, HTML, XML, JSON, etc. 
 *	only HTTP protocol. Less security
 *	API calls can be cached.
