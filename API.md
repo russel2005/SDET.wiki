@@ -36,3 +36,9 @@
 * a)	OAuth is an open standard for access delegation. It is not authentication only, its access delegation (grant of authority by one party to another). It is not an authentication protocol/framework, actually, it is authorization standard.
 * b)	OAuth provides to clients a “secure delegated access” to server resources on behalf of a resource owner
 
+### PATH param VS QUERY param?
+* Query param: this is most of the time optional but it depends on API, it defines after '?' mark. `key' and `value` format. example: `https://api.trello.com/1/boards/1234?name=my new board name`
+note: it is not part of the path, it is additional information when we calling the resource.
+* PATH param: it defines before '?' mark. 
+example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
+note: here `apiVersion` and `id` is path param. and use ':' before the key
