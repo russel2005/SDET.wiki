@@ -3,7 +3,7 @@ The feature file contains the Gherkin source.
 •	The When keyword precedes text defining an action.
 •	The Then keyword precedes text defining the result of the action on the context (or expected result).
 
-# Background: it runs before each scenario but after any `@Before` hook
+### Background: it runs before each scenario but after any `@Before` hook
 **Cucumber test runner class>RunAdhocCukes.java**
 `@RunWith(Cucumber.class)` // Junit annotation tells JUnit to run this class as Cucumber test
 //@CucumberOptions annotation provide feature file and step definition class location
