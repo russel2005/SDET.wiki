@@ -20,21 +20,25 @@ The feature file contains the Gherkin source.
     `public static void init() {  System.setProperty("RTEID", "dev");}`
 `}`
 
-**What approach you follow TDD vs BDD?**
+**What approach you follow TDD vs BDD vs ATDD**
 **TDD** (Test Driven Development)
-* 1) TDD focuses on how the functionality is implemented.	                        
+* 1) TDD is more technical and is written in the same language in which feature is implemented.	                        
 * 2) Tests in TDD can only be understood by people with programming knowledge.  
 * 3) TDD results in improved quality of code, high test coverage and the code that is more reusable and flexible
 
 ** BDD **(Behavior Driven Development)
-* 1) BDD focuses on the behavior of an application for the end user
+* 1) BDD focuses on the behavior of an application for the end-user
 * 2) Tests in BDD can be understood by any person including the ones without any programming knowledge.
 * 3) BDD is an extension to TDD
 
+** ATDD **(Acceptance Test Driven Development)
+* 1) focuses on capturing the requirements.
+* 2) can be written same as BDD format
+* 3) do not require any technical knowledge
 Note: Neither methodology is better than the other. It depends on the person and the project team to decide on which methodology to use
 
 
-**Scenario outline:** test factorial number with calculator
+**Scenario outline:** test factorial number with a calculator
 * Given I have entered `<input>` into the calculator
 * When I press `<button>`
 * Then the result should be `<output>` on the screen
