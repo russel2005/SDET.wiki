@@ -41,4 +41,4 @@
 note: it is not part of the path, it is additional information when we calling the resource.
 * PATH param: it defines before '?' mark. 
 example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
-note: here `apiVersion` and `id` is path param. and use ':' before the key
+* note: here `apiVersion` and `id` is path param. and use ':' before the key. we can't disable the path param.
