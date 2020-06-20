@@ -1,5 +1,5 @@
-What is TestNG?
-TestNG is a testing framework designed to simplify a broad range of testing needs, from unit testing to integration testing. TestNG is a testing framework inspired from JUnit and NUnit. It has more functionalities compared to JUnit and NUnit and it makes more powerful and easier to use.
+## What is TestNG?
+TestNG is a testing framework designed to simplify a broad range of testing needs, from unit testing to integration testing. TestNG is a testing framework inspired from JUnit and NUnit. It has more functionalities compared to JUnit and NUnit and it makes it more powerful and easier to use.
 TestNG Annotations:
 @Test: Marks a class or a method as a part of the test.
 @BeforeMethod: executed before every @test annotated method.
@@ -35,24 +35,25 @@ Some other TestNG Annotations, we need to discuss here are mentioned below:
 ### 3)	How to Group Test?
 * @Test (groups = { "smokeTest", "functionalTest" })
 * `<?xml version="1.0" encoding="UTF-8"?>`
-*    `<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" > `
-*    `<suite name="softwaretestingmaterial">`
-*      `<test name="testngTest"> `
-*         `<groups>`
-*             `<run>`
-*                 `<include name="smokeTest" />`
-*             `</run>`
-*          `</groups> `
-*       `<classes>`
-*            `<class name="softwareTestingMaterial.TestCase1" />`
-*           `<class name="softwareTestingMaterial.TestCase2" />`
-*      `</classes>`
-*  `</test>`
+* `<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >` 
+* `<suite name="softwaretestingmaterial">`
+*	`<test name="testngTest">`
+*	`<groups>`              
+*		`<run>`
+*			`<exclude name="smokeTest"/>`
+*			`<include name="functionalTest"/>`
+*		`</run>`   
+*	`</groups>` 
+*	`<classes>`
+*		`<class name="softwareTestingMaterial.TestCase1" />`
+*		`<class name="softwareTestingMaterial.TestCase2" />`
+*	`</classes>`
+*	`</test>`
 * `</suite>`
-### 4)How to run multiple times testng test? 
+### 4)How to run multiple times test? 
 * `@Test(invocationCount = 100)`
 
-5)Always run test
+### 5)Always run a test
 * `@BeforeClass( alwaysRun = true )`
 
 ### 6)How to Parameterized test with tenstng xml?
@@ -129,7 +130,7 @@ To run both the browsers in parallel, use the below code in your testng.xml file
 Note:  If you forget to call assertAll() at the end of your test, the test will pass even if any assert objects threw exceptions as shown in the above example. So don’t forget to add assertAll()
  
 ###  10)Priority in TestNG with multiple classes?
-Two class with @Test with priority…
+Two classes with @Test with priority…
 * `@Test( priority = 1 )`
 * `public void testA1() {     System.out.println("testA1"); }`
 
@@ -171,9 +172,9 @@ so in this case, In your suite xml use group-by-instances="true"
 * `</test>`
 * `</suite> `
 
-**Here you have to consider 2 points :**
+**Here you have to consider 2 points:**
 1. If you are not using any priority in your test method then TestNG assign by default priority=0 to the Test Method
-2. If there is same priority assign to test methods then execution order will be alphabetically.
+2. If there is the same priority assign to test methods then the execution order will be alphabetical.
 
 ### 11)	TestNG.xml with POM.xml
 *  ` <profiles>`
@@ -197,7 +198,7 @@ so in this case, In your suite xml use group-by-instances="true"
 * `</profiles>`
 ***
 ### 12) How to run TestNG test form Command prompt?
-Also yo ucould run TestNG using Batch file(.bat file)
+Also, you could run TestNG using Batch file(.bat file)
 Copy the below code and place it in a notepad and save the file using .bat extension.
 
 * `set projectLocation=C:\testng\Project`
