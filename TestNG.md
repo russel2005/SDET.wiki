@@ -1,3 +1,8 @@
+## TestNG: install in the eclipse. 
+`dl.bintray.com/testng-team/testng-eclipse-release/`
+GO to Help and select Install New Software >> Add >> Name TestNG and Location Paste this above link.
+Need to wait for processing.
+
 ## What is TestNG?
 TestNG is a testing framework designed to simplify a broad range of testing needs, from unit testing to integration testing. TestNG is a testing framework inspired from JUnit and NUnit. It has more functionalities compared to JUnit and NUnit and it makes it more powerful and easier to use.
 TestNG Annotations:
