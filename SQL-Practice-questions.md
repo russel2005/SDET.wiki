@@ -6,16 +6,19 @@ A Database Management System (DBMS) is a software application that interacts wit
 ###There are two types of DBMS:
 *	Relational Database Management System: The data is stored in relations (tables). Example – MySQL.
 *	Non-Relational Database Management System: There is no concept of relations, tuples and attributes.  Example – Mongo
+
 ##2)	What do you mean by table and field in SQL?
 A table refers to a collection of data in an organized manner in form of rows and columns. A field refers to the number of columns in a table. For example:
 *Table:  Student_Information
 *Field: Stu Id, Stu Name, Stu Marks
+
 ##3)	What is a relationship and what are they?
 Database Relationship is defined as the connection between the tables in a database. There are various data basing relationships, and they are as follows:.
 *	One to One Relationship.
 *	One to Many Relationship.
 *	Many to One Relationship.
 *	Self-Referencing Relationship.
+
 ##4)	What are the different types of SQL commands?
 SQL commands are segregated into the following types:
 *a.	DDL – Data Definition Language
