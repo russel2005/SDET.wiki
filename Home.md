@@ -1,9 +1,12 @@
 
 **Tell me about yourself:**
+1. I Describe myself as Resourceful, 
+> someone who take Responsibility, the ownership when the problem occur,
+> someone who can work under pressure, and multitask toward your company's succeed.
 1. Hi, This is ------ here, I’m having around __yrs of QA experience. Last __ yrs totally involved automation activities but It’s not like I’m not involved in any functional/manual testing. I would say 60/40 % automation/manual testing have done.
-1. I'm pretty much comfortable with open source, as well as licensed based technology also. 
-1. I'm having very good exposure with selenium, API testing with Postman, SoupUI, Rest Assured, Jmeter.
-1. I'm having very good exposure Designing the framework from scratch as well as working on an existing framework.
+1. I'm pretty much comfortable with open source, as well as licensed-based technology also. 
+1. I'm having very good exposure to selenium, API testing with Postman, SoupUI, Rest Assured, and Jmeter.
+1. I'm having very good exposure to Designing the framework from scratch as well as working on an existing framework.
 1. I'm pretty much comfortable with different automation approaches like data-driven, keyword-driven, and hybrid frameworks. 
 1.  very good exposure on the Page object model also respects selenium.
 1. my most preferred language is JAVA, Python but also I do have knowledge JS, TypeScript with selenium web-driver.
@@ -15,7 +18,7 @@
 1. Hands-on experience Database backend testing with Oracle/SQL server DB, MySQL And check NoSQL database like Elasticsearch, MongoDB, DynamoDB.
 1. Perform thorough manual and automated testing for newly developed features, as well as new customer data integrations, ensuring that all requirements and acceptance criteria are met.
 
-**What is your role responsibilities?**
+**What are your role responsibilities?**
 I'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, I'm using selenium webdriver with java language binding. I'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
 I also involved in back-end automation activities. using rest assured, we had lots of backend services, lots of API are there, so we are responsible for that automation.
 Involved in the sprint plan of the project
