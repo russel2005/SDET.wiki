@@ -125,7 +125,7 @@ LIKE operator is used for pattern matching, and it can be used as -.
 *2.	_(Underscore) – Matching exactly one character.
 ##23)	How can you create an empty table from an existing table?
 Example will be -.
-* `Select * into studentcopy from student where 1=2`
+`Select * into studentcopy from student where 1=2`
 Here, we are copying student table to another table with the same structure with no rows copied.
 ##24)	What is the difference between CHAR and VARCHAR2 datatype in SQL?
 When stored in a database, varchar2 uses only the allocated space. E.g. if you have a varchar2(1999) and put 50 bytes in the table, it will use 52 bytes.
@@ -257,12 +257,15 @@ SQL string functions are used primarily for string manipulation. Some of the wid
 Single Line Comments: Single line comments start with two consecutive hyphens (--) 
 and ended by the end of the line
 Multi-Line Comments: Multi-line comments start with /* and end with */. Any text between /* and */ will be ignored.
+
 ##53)	What is the difference between NVL and NVL2 functions?
 he NVL (exp1, exp2) function converts the expression exp1 to the target expression exp2 if exp1 contains NULL. exp1 has same data type as that of a return value.
 The NVL2 (exp1, exp2, exp3) function checks the first expression exp1, if exp1 is not null then, the second expression exp2 is returned as a result. If the first expression exp1 is null, then the third expression exp3 is returned as a result.
+##54) How to fetch common records from two tables?
+using INTERSECT
 
-ADVANCED SQL Qestions:
-###001) is there any way to find out column is indexed or not? I f yes how?
+ADVANCED SQL Questions:
+###001) is there any way to find out column is indexed or not? If yes how?
 select * from all_ind_columns where table_name='VGITRANTBL';
 output sample:
 * 	INDEX_OWNER	INDEX_NAME	TABLE_OWNER	TABLE_NAME	COLLMN_NAME	COLLMN_POSITION	COLLUMN_LENGTH	CHAR_LENGTH	DESCEND
@@ -305,7 +308,7 @@ SELECT count(customer_id) AS cust_not_123_total FROM orders WHERE customer_id <>
 
 Answer:   ?
 Q.1002 Given the following tables:
-sql> SELECT * FROM runners;
+`sql> SELECT * FROM runners;
 +----+--------------+
 | id | name         |
 +----+--------------+
@@ -314,15 +317,15 @@ sql> SELECT * FROM runners;
 |  3 | Alice Jones  |
 |  4 | Bobby Louis  |
 |  5 | Lisa Romero  |
-+----+--------------+	sql> SELECT * FROM races;
-+----+----------------+-----------+
++----+--------------+	sql> SELECT * FROM races;`
+`+----+----------------+-----------+
 | id | event                   | winner_id |
 +----+----------------+-----------+
 |  1 | 100 meter dash |  2        |
 |  2 | 500 meter dash |  3        |
 |  3 | cross-country     |  2        |
 |  4 | triathalon            |  NULL |
-+----+----------------+-----------+
++----+----------------+-----------+`
 
 	
 What will be the result of the query below?
@@ -331,23 +334,23 @@ Explain your answer and also provide an alternative version of this query that w
 Answer:
 Surprisingly, given the sample data provided, the result of this query will be an empty set. The reason for this is as follows: If the set being evaluated by the SQL NOT IN condition contains any values that are null, then the outer query here will return an empty set, even if there are many runner ids that match winner_ids in the races table. Knowing this, a query that avoids this issue would be as follows:
 
-SELECT * FROM runners WHERE id NOT IN (SELECT winner_id FROM races WHERE winner_id IS NOT null);
+`SELECT * FROM runners WHERE id NOT IN (SELECT winner_id FROM races WHERE winner_id IS NOT null);`
 
-Q.1003
+##Q.1003
 What is wrong with this SQL query? Correct it so it executes properly.
-SELECT Id, YEAR(BillingDate) AS BillingYear 
+`SELECT Id, YEAR(BillingDate) AS BillingYear 
 FROM Invoices
-WHERE BillingYear >= 2010;
+WHERE BillingYear >= 2010;`
 
 Answer:
 The expression BillingYear in the WHERE clause is invalid. Even though it is defined as an alias in the SELECT phrase, which appears before the WHERE phrase, the logical processing order of the phrases of the statement is different from the written order. Most programmers are accustomed to code statements being processed generally top-to-bottom or left-to-right, but T-SQL processes phrases in a different order.
 The correct query should be:
 
-SELECT Id, YEAR(BillingDate) AS BillingYear
+`SELECT Id, YEAR(BillingDate) AS BillingYear
 FROM Invoices
-WHERE YEAR(BillingDate) >= 2010;
+WHERE YEAR(BillingDate) >= 2010;`
 
-Q.1004
+##Q.1004
 Write an SQL Query to find list of Employee_Name start with ‘E’ from the below table
 |  Employee_Name   	|  Salary|
 -----------------------------------------
@@ -359,13 +362,13 @@ Write an SQL Query to find list of Employee_Name start with ‘E’ from the bel
 
 Answer: SELECT * FROM Employee_Details WHERE Employee_Name like 'E%';
 
-Q.1005
+##Q.1005
 Assume a schema of Emp ( Id, Name, DeptId ) , Dept ( Id, Name).
 If there are 10 records in the Emp table and 5 records in the Dept table, how many rows will be displayed in the result of the following SQL query:
 Select * From Emp, Dept;
 Explain your answer:
 as a “cartesian product” or “cross join”, which is the default whenever the ‘where’ clause is omitted. The query will result in 50 rows.
-Q.1006
+##Q.1006
 Given a table SALARIES, such as the one below, that has m = male and f = female values. Swap all f and m values (i.e., change all f values to m and vice versa) with a single update query and no intermediate temp table.
 Id  Name  	Sex  Salary
 1   A     		m     2500
@@ -376,7 +379,7 @@ Id  Name  	Sex  Salary
 Answer:
 UPDATE SALARIES SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END
 
-Q.1007
+##Q.1007
 To select all the even/odd number records from a table:
 select empno, ename from emp where mod(empno,2)=0;   even records in oracle
 select empno, ename from emp where mod(empno,2)=1;	odd records in oracle
@@ -385,7 +388,7 @@ Select * from table where id % 2 <> 0;   odd in mysql
 SELECT * FROM EMPLOYEE 
 WHERE id IN(SELECT id FROM EMPLOYEE WHERE id%2 = 0);  even in mysql with subquery
 
-Q.1008
+##Q.1008
 
 Write a SQL query to find the 10th highest employee salary from an Employee table. Explain your answer. (Note: You may assume that there are at least 10 records in the Employee table.)
 Answer: This can be done as follows:
@@ -413,7 +416,7 @@ And in PostgreSQL this can be:
 
 SELECT DISTINCT Salary FROM Employee ORDER BY Salary DESC LIMIT 1 OFFSET 9;
 
-Q.1008
+##Q.1008
 Find the SQL statement below that is equal to the following: 
 SELECT name FROM customer WHERE state = 'VA';
 
@@ -424,7 +427,7 @@ D.	SELECT name FROM customer WHERE state IN ('VA');
 
 Answer: D
 
-Q.1009
+##Q.1009
 
 Given a table dbo.users where the column user_id is a unique numeric identifier, how can you efficiently select the first 100 odd user_id values from the table?
 
@@ -435,14 +438,14 @@ Answer:
 SELECT TOP 100 user_id FROM dbo.users WHERE user_id % 2 = 1 ORDER BY user_id
 
 
-Q.1010
+##Q.1010
 
 How can you select all the even number records from a table? 
 Answer: To select all the even number records from a table:
 Select * from table where id % 2 = 0 
 
 
-Q.1011
+##Q.1011
 
 Given a table Employee having columns empName and empId, what will be the result of the SQL query below?
 
@@ -450,7 +453,7 @@ select empName from Employee order by 2 desc;
 
 Answer: cause the statement to throw an error while executing the above sql query. “Order by 2” is only valid when there are at least two columns being used in select statement.
 
-Q.1012
+##Q.1012
 
 What is the command used to fetch the first 5 characters of a string?
 Some of the ways to fetch the first 5 characters of a string are as follows:
@@ -459,7 +462,7 @@ Answer:
 SELECT RIGHT(EmpName,5) AS EmployeeName FROM Employee
 SELECT SUBSTRING(EmpName,1,5) AS EmployeeName FROM Employee
 
-Q.1013
+##Q.1013
 How do you get the last id without the max function?
 In MySQL:	         select id from table order by id desc limit 1
 In SQL Server:	select top 1 id from table order by id desc
@@ -480,7 +483,7 @@ Answer:
 update table set col2 = case when col1 = 1 then 0 else 1 end;
 
 
-Q.1015
+##Q.1015
 
 Table is as follows:
 
@@ -493,7 +496,7 @@ Print the rows which have ‘Yellow’ in one of the columns C1, C2, or C3, but 
 Answer:
 SELECT * FROM table WHERE 'Yellow' IN (C1, C2, C3);
 
-Q.1015
+##Q.1015
 
 Consider the Employee table below.
 Emp_Id	Emp_name	Salary	Manager_Id
@@ -523,7 +526,7 @@ group by b.emp_id, b.emp_name
 order by b.emp_id;
 
 
-Q.1016
+##Q.1016
 
 How to add new Employee details in an Employee_Details table with the following details?
 Employee_Name: John, Salary: 5500, Age: 29?
@@ -532,23 +535,23 @@ Answer:
 INSERT into Employee_Details (Employee_Name, Salary, Age) VALUES (‘John’, 5500 , 29);
 
 
-Q.1017
+##Q.1017
 How to find a duplicate record?
 
 1.	1.duplicate records with one field
 
 2.	2.duplicate records with more than one field
 
-1
-SELECT name, COUNT(email) FROM users
- GROUP BY email
- HAVING COUNT(email) > 1; 
-2
-SELECT name, email, COUNT(*) FROM users
- GROUP BY name, email
- HAVING COUNT(*) > 1;
+> 1
+> SELECT name, COUNT(email) FROM users
+>  GROUP BY email
+>  HAVING COUNT(email) > 1; 
+> 2
+> SELECT name, email, COUNT(*) FROM users
+>  GROUP BY name, email
+>  HAVING COUNT(*) > 1;
 
-Q.1018
+##Q.1018
 What is the difference between Union and Union All command?
 Table1 has 10 records, Table2 has 10 records. Last record from both the tables are same.
 If you run Union query.
@@ -566,125 +569,126 @@ Union all Output: Total 19 records
 
 Note: Data type of all the columns in the two tables should be same.
 
-Q.1019  
+##Q.1019  
 How to add a column ‘Salary’ to a table Employee_Details?
 
 Answer: ALTER TABLE Employee_Details ADD (Salary);
 
-Q.1020
+##Q.1020
 Given the following tables:
 
-SELECT * FROM users;
-user_id  	username
-1        		John Doe                                                                               
-2        		Jane Don                                                                               
-3       		Alice Jones                                                                            
-4       		Lisa Romero
+> SELECT * FROM users;
+> user_id  	username
+> 1        		John Doe                                                                               
+> 2        		Jane Don                                                                               
+> 3       		Alice Jones                                                                            
+> 4       		Lisa Romero
 
-SELECT * FROM training_details;
-user_training_id  	user_id  	training_id  	training_date
-1                	 	1        		1            		"2015-08-02"
-2                 		2        		1            		"2015-08-03"
-3                 		3        		2           		"2015-08-02"
-4                 		4        		2            		"2015-08-04"
-5                 		2        		2            		"2015-08-03"
-6                 		1        		1            		"2015-08-02"
-7                 		3        		2            		"2015-08-04"
-8                		4        		3            		"2015-08-03"
-9                		1        		4            		"2015-08-03"
-10                		3        		1            		"2015-08-02"
-11                		4        		2            		"2015-08-04"
-12                		3        		2            		"2015-08-02"
-13                		1        		1            		"2015-08-02"
-14                		4        		3            		"2015-08-03"
+> SELECT * FROM training_details;
+> user_training_id  	user_id  	training_id  	training_date
+> 1                	 	1        		1            		"2015-08-02"
+> 2                 		2        		1            		"2015-08-03"
+> 3                 		3        		2           		"2015-08-02"
+> 4                 		4        		2            		"2015-08-04"
+> 5                 		2        		2            		"2015-08-03"
+> 6                 		1        		1            		"2015-08-02"
+> 7                 		3        		2            		"2015-08-04"
+> 8                		4        		3            		"2015-08-03"
+> 9                		1        		4            		"2015-08-03"
+> 10                		3        		1            		"2015-08-02"
+> 11                		4        		2            		"2015-08-04"
+> 12                		3        		2            		"2015-08-02"
+> 13                		1        		1            		"2015-08-02"
+> 14                		4        		3            		"2015-08-03"
 Write a query to get the list of users who took the a training lesson more than once in the same day, grouped by user and training lesson, each ordered from the most recent lesson date to oldest date.
 Answer:
-SELECT   u.user_id, u.username, t.training_id, t.training_date,
-         count( t.user_training_id ) AS count
-  FROM users u JOIN training_details t ON t.user_id = u.user_id
-  GROUP BY u.user_id,
-           u.username,
-           t.training_id,
-           t.training_date
-  HAVING count( t.user_training_id ) > 1
-  ORDER BY t.training_date DESC;
+> SELECT   u.user_id, u.username, t.training_id, t.training_date,
+>          count( t.user_training_id ) AS count
+>   FROM users u JOIN training_details t ON t.user_id = u.user_id
+>   GROUP BY u.user_id,
+>            u.username,
+>            t.training_id,
+>            t.training_date
+>   HAVING count( t.user_training_id ) > 1
+>   ORDER BY t.training_date DESC;
 
 Output:
-user_id  username      training_id  training_date             count
-4        Lisa Romero   2            August, 04 2015 00:00:00  2
-4        Lisa Romero   3            August, 03 2015 00:00:00  2
-1        John Doe      1            August, 02 2015 00:00:00  3
-3        Alice Jones   2            August, 02 2015 00:00:00  2
+> user_id  username      training_id  training_date             count
+> 4        Lisa Romero   2            August, 04 2015 00:00:00  2
+> 4        Lisa Romero   3            August, 03 2015 00:00:00  2
+> 1        John Doe      1            August, 02 2015 00:00:00  3
+> 3        Alice Jones   2            August, 02 2015 00:00:00  2
 
-Q.1021
+##Q.1021
 How to change a value of the field ‘Salary’ as 7500 for an Employee_Name ‘John’ in a table Employee_Details?
 
 Answer:
 UPDATE Employee_Details set Salary = 7500 where Employee_Name = ‘John’;
 
-Q.1022
+##Q.1022
 Write the command to remove all Players named Sachin from the Players table.
 
 Answer: DELETE from Players WHERE Player_Name = ‘Sachin’
 
-Q.1023
+##Q.1023
 How do you copy data from one table to another table?
 INSERT INTO table2 (column1, column2, column3 ...)
 SELECT column1, column2, column3...
 FROM table1
 WHERE condition;
 
-Q.1024
+##Q.1024
 Write an SQL Query to find an Employee_Name whose Salary is equal or greater than 5000 from the below table Employee_Details.
-|  Employee_Name   	|  Salary|
------------------------------------------
-|  John            		|  2500  |
-|  Emma            	|  3500  |
-|  Mark            		|  5500  |
-|  Anne            		|  6500  |
------------------------------------------
+> |  Employee_Name   	|  Salary|
+> -----------------------------------------
+> |  John            		|  2500  |
+> |  Emma            	        |  3500  |
+> |  Mark            		|  5500  |
+> |  Anne            		|  6500  |
+> -----------------------------------------
 
-Answer: SELECT Employee_Name FROM Employee_Details WHERE Salary>=5000;
+Answer: `SELECT Employee_Name FROM Employee_Details WHERE Salary>=5000;`
 
-Q.1025
+##Q.1025
 How do you update F as M and M as F from the below table TestTable? 
-|  Name    	|  Gender  |
--------------------------------------
-|  John   	 |     M    |
-|  Emma     	 |     F     |
-|  Mark   	 |     M    |
-|  Anne   	 |     F     |
--------------------------------------
+> |  Name    	|  Gender  |
+> -------------------------------------
+> |  John   	 |     M    |
+> |  Emma     	 |     F     |
+> |  Mark   	 |     M    |
+> |  Anne   	 |     F     |
+> -------------------------------------
 
-Answer: UPDATE TestTable SET Gender = CASE Gender WHEN 'F' THEN 'M' ELSE 'F' END
+Answer: `UPDATE TestTable SET Gender = CASE Gender WHEN 'F' THEN 'M' ELSE 'F' END;`
 
 Advanced
-Q.1026 
+##Q.1026 
 Given these contents of the Customers table:
-Id	Name			ReferredBy
-1	John Doe		NULL
-2	Jane Smith		NULL
-3	Anne Jenkins		2
-4	Eric Branford		NULL
-5	Pat Richards		1
-6	Alice Barnes		2
+> Id	Name			ReferredBy
+> 1	John Doe		NULL
+> 2	Jane Smith		NULL
+> 3	Anne Jenkins		2
+> 4	Eric Branford		NULL
+> 5	Pat Richards		1
+> 6	Alice Barnes		2
 Here is a query written to return the list of customers not referred by Jane Smith:
-SELECT Name FROM Customers WHERE ReferredBy <> 2;
+`SELECT Name FROM Customers WHERE ReferredBy <> 2;`
+
 What will be the result of the query? Why? What would be a better way to write it?
 Answer:
-Although there are 4 customers not referred by Jane Smith (including Jane Smith herself), the query will only return one: Pat Richards. All the customers who were referred by nobody at all (and therefore have NULL in their ReferredBy column) don’t show up. But certainly those customers weren’t referred by Jane Smith, and certainly NULL is not equal to 2, so why didn’t they show up?
-SQL Server uses three-valued logic, which can be troublesome for programmers accustomed to the more satisfying two-valued logic (TRUE or FALSE) most programming languages use. In most languages, if you were presented with two predicates: ReferredBy = 2 and ReferredBy <> 2, you would expect one of them to be true and one of them to be false, given the same value of ReferredBy. In SQL Server, however, if ReferredBy is NULL, neither of them are true and neither of them are false. Anything compared to NULL evaluates to the third value in three-valued logic: UNKNOWN.
+Although there are 4 customers not referred by Jane Smith (including Jane Smith herself), the query will only return one: Pat Richards. All the customers who were referred by nobody at all (and therefore have NULL in their ReferredBy column) don’t show up. But certainly, those customers weren’t referred by Jane Smith, and certainly NULL is not equal to 2, so why didn’t they show up?
+SQL Server uses three-valued logic, which can be troublesome for programmers accustomed to the more satisfying two-valued logic (TRUE or FALSE) most programming languages use. In most languages, if you were presented with two predicates: ReferredBy = 2 and ReferredBy <> 2, you would expect one of them to be true and one of them to be false, given the same value of ReferredBy. In SQL Server, however, if ReferredBy is NULL, neither of them is true and neither of them is false. Anything compared to NULL evaluates to the third value in three-valued logic: UNKNOWN.
 The query should be written in one of two ways:
-SELECT Name FROM Customers WHERE ReferredBy IS NULL OR ReferredBy <> 2;
+`SELECT Name FROM Customers WHERE ReferredBy IS NULL OR ReferredBy <> 2;`
 …or:
-SELECT Name FROM Customers 
-WHERE ISNULL(ReferredBy, 0) <> 2; 		-- (Or COALESCE() )
+> SELECT Name FROM Customers 
+> WHERE ISNULL(ReferredBy, 0) <> 2; 		-- (Or COALESCE() )
 Watch out for the following, though!
-SELECT Name FROM Customers WHERE ReferredBy = NULL OR ReferredBy <> 2;
+`SELECT Name FROM Customers WHERE ReferredBy = NULL OR ReferredBy <> 2;`
 This will return the same faulty set as the original. Why? We already covered that: Anything compared to NULL evaluates to the third value in the three-valued logic: UNKNOWN. That “anything” includes NULL itself! That’s why SQL Server provides the IS NULL and IS NOT NULL operators to specifically check for NULL. Those particular operators will always evaluate to true or false.
-Even if a candidate doesn’t have a great amount of experience with SQL Server, diving into the intricacies of three-valued logic in general can give a good indication of whether they have the ability learn it quickly or whether they will struggle with it.
+Even if a candidate doesn’t have a great amount of experience with SQL Server, diving into the intricacies of three-valued logic in general can give a good indication of whether they have the ability to learn it quickly or whether they will struggle with it.
 
-Q.1027 
+##Q.1027 
 
 Given a table TBL with a field Nmbr that has rows with the following values:
 
@@ -695,11 +699,11 @@ Write a query to add 2 where Nmbr is 0 and add 3 where Nmbr is 1.
 Answer:
 update TBL set Nmbr = case when Nmbr = 0 then Nmbr+2 else Nmbr+3 end;
 
-Q.1028 
+##Q.1028 
 
 What will be the output of the below query, given an Employee table having 10 records?
 
-BEGIN TRAN
+BEGIN TRANSACTION
 TRUNCATE TABLE Employees
 ROLLBACK
 SELECT * FROM Employees
