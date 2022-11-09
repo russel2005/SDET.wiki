@@ -1,25 +1,25 @@
 Prepared By Russel
 
-##1)	What do you mean by DBMS? What are its different types?
+## 1)	What do you mean by DBMS? What are its different types?
  A database is a structured collection of data.
 A Database Management System (DBMS) is a software application that interacts with the user, applications and the database itself to capture and analyze data. A DBMS allows a user to interact with the database. The data stored in the database can be modified, retrieved and deleted and can be of any type like strings, numbers, images etc.
-###There are two types of DBMS:
+### There are two types of DBMS:
 *	Relational Database Management System: The data is stored in relations (tables). Example – MySQL.
 *	Non-Relational Database Management System: There is no concept of relations, tuples and attributes.  Example – Mongo
 
-##2)	What do you mean by table and field in SQL?
+## 2)	What do you mean by table and field in SQL?
 A table refers to a collection of data in an organized manner in form of rows and columns. A field refers to the number of columns in a table. For example:
 *Table:  Student_Information
 *Field: Stu Id, Stu Name, Stu Marks
 
-##3)	What is a relationship and what are they?
+## 3)	What is a relationship and what are they?
 Database Relationship is defined as the connection between the tables in a database. There are various data basing relationships, and they are as follows:.
 *	One to One Relationship.
 *	One to Many Relationship.
 *	Many to One Relationship.
 *	Self-Referencing Relationship.
 
-##4)	What are the different types of SQL commands?
+## 4)	What are the different types of SQL commands?
 SQL commands are segregated into the following types:
 *a.	DDL – Data Definition Language
 *b.	DML – Data Manipulation Language
@@ -45,35 +45,35 @@ TCL commands are used to manage the changes made by DML statements.
 *	COMMIT: To write and store the changes to the database
 *	ROLLBACK: To restore the database since the last commit
 
-##5)	What is an Index?
+## 5)	What is an Index?
 An index is performance tuning method of allowing faster retrieval of records from the table. An index creates an entry for each value and it will be faster to retrieve data.
-##6)	What is a View?
+## 6)	What is a View?
 A view is a virtual table which consists of a subset of data contained in a table. Views are not virtually present, and it takes less space to store. View can have data of one or more tables combined, and it is depending on the relationship.
 CREATE VIEW view_name AS SELECT column_name1, column_name2 FROM table_name WHERE CONDITION;
-##7)	What are Views used for?
+## 7)	What are Views used for?
 A view refers to a logical snapshot based on a table or another view. It is used for the following reasons:
 *	Restricting access to data.
 *	Making complex queries simple.
 *	Ensuring data independence.
 *	Providing different views of same data.
 
-##8)	What is a Primary key?
+## 8)	What is a Primary key?
 
 *	A Primary key is a column (or collection of columns) or a set of columns that uniquely identifies each row in the table.
 *	Uniquely identifies a single row in the table
 *	Null values not allowed	 
 Example- In the Student table, Stu_ID is the primary key.
-##9)	What is a unique key?
+## 9)	What is a unique key?
 *	Uniquely identifies a single row in the table.
 *	Multiple values allowed per table.
 *	Null values allowed.
-##10)	What is a foreign key?
+## 10)	What is a foreign key?
 *	Foreign key maintains referential integrity by enforcing a link between the data in two tables.
 *	The foreign key in the child table references the primary key in the parent table.
 *	The foreign key constraint prevents actions that would destroy links between the child and parent tables.
-##11)	What is a join?
+## 11)	What is a join?
 This is a keyword used to query data from more tables based on the relationship between the fields of the tables. Keys play a major role when JOINs are used.
-##12)	What are the types of join and explain each?
+## 12)	What are the types of join and explain each?
 There are various types of join which can be used to retrieve data and it depends on the relationship between tables.
 *	Inner Join.
 Inner join return rows when there is at least one match of rows between the tables.
@@ -83,11 +83,11 @@ Right join return rows which are common between the tables and all rows of Right
 Left join return rows which are common between the tables and all rows of Left hand side table. Simply, it returns all the rows from Left hand side table even though there are no matches in the Right hand side table.
 *	Full Join.
 Full join return rows when there are matching rows in any one of the tables. This means, it returns all the rows from the left hand side table and all the rows from the right hand side table.
-##13  What is Self-Join?
+## 13  What is Self-Join?
 Self-join is set to be query used to compare to itself. This is used to compare values in a column with other values in the same column in the same table. ALIAS ES can be used for the same table comparison.
 ##14)  What is Cross-Join?
 Cross join defines as Cartesian product where number of rows in the first table multiplied by number of rows in the second table. If suppose, WHERE clause is used in cross join then the query will work like an INNER JOIN.
-##15)	What is a constraint?
+## 15)	What is a constraint?
 Constraint can be used to specify the limit on the data type of table. Constraint can be specified while creating or altering the table statement. Sample of constraint are.
 *	NOT NULL.
 *	CHECK.
@@ -95,76 +95,76 @@ Constraint can be used to specify the limit on the data type of table. Constrain
 *	UNIQUE.
 *	PRIMARY KEY.
 *	FOREIGN KEY.
-##16)	What is the difference between DELETE and TRUNCATE commands?
+## 16)	What is the difference between DELETE and TRUNCATE commands?
 DELETE command is used to remove rows from the table, and WHERE clause can be used for conditional set of parameters. Commit and Rollback can be performed after delete statement.
 TRUNCATE removes all rows from the table. Truncate operation cannot be rolled back.
 DELETE FROM table_name WHERE condition;
 TRUNCATE TABLE customers;
 DROP TABLE customers;
-##17)	What is the difference between TRUNCATE and DROP statements?
+## 17)	What is the difference between TRUNCATE and DROP statements?
 TRUNCATE removes all the rows from the table, and it cannot be rolled back. DROP command removes a table from the database and operation cannot be rolled back.
 
-##18)	What is an ALIAS command?
+## 18)	What is an ALIAS command?
 ALIAS name can be given to a table or column. This alias name can be referred in WHERE clause to identify the table or column.
 Example-.
 Select st.StudentID, Ex.Result from student st, Exam as Ex where st.studentID = Ex. StudentID
-##19)	How to select unique records from a table?
+## 19)	How to select unique records from a table?
 Select unique records from a table by using DISTINCT keyword.
 Select DISTINCT StudentID, StudentName from Student.
-##20)	What is the command used to fetch first 5 characters of the string?
+## 20)	What is the command used to fetch first 5 characters of the string?
 There are many ways to fetch first 5 characters of the string -.
 Select SUBSTRING(StudentName,1,5) as studentname from student
-##21)	What are aggregate and scalar functions?
+## 21)	What are aggregate and scalar functions?
 Aggregate functions are used to evaluate mathematical calculation and return single values. This can be calculated from the columns in a table. Scalar functions return a single value based on the input value.
 Example -.
 Aggregate – max(), count - Calculated with respect to numeric.
 Scalar – UCASE(), NOW() – Calculated with respect to strings.
-##22)	Which operator is used in query for pattern matching?
+## 22)	Which operator is used in query for pattern matching?
 LIKE operator is used for pattern matching, and it can be used as -.
 *1.	% - Matches zero or more characters.
 *2.	_(Underscore) – Matching exactly one character.
-##23)	How can you create an empty table from an existing table?
+## 23)	How can you create an empty table from an existing table?
 Example will be -.
 `Select * into studentcopy from student where 1=2`
 Here, we are copying student table to another table with the same structure with no rows copied.
-##24)	What is the difference between CHAR and VARCHAR2 datatype in SQL?
+## 24)	What is the difference between CHAR and VARCHAR2 datatype in SQL?
 When stored in a database, varchar2 uses only the allocated space. E.g. if you have a varchar2(1999) and put 50 bytes in the table, it will use 52 bytes.
 But when stored in a database, char always uses the maximum length and is blank-padded. E.g. if you have char(1999) and put 50 bytes in the table, it will consume 2000 bytes.
 ##25)	Update specific records (column value) in the table ?
 update emp set job='TEAM LEAD' where ename = 'jane';
-##26)	Are NULL values same as that of zero or a blank space? 
+## 26)	Are NULL values same as that of zero or a blank space? 
 A NULL value is not at all same as that of zero or a blank space. NULL value represents a value which is unavailable, unknown, assigned or not applicable whereas a zero is a number and blank space is a character.
 ##27)	What is the need for group functions in SQL? 
 Group functions work on the set of rows and returns one result per group. Some of the commonly used group functions are: AVG, COUNT, MAX, MIN, SUM, VARIANCE.
 
-##28)	Write a SQL query to find the names of employees that begin with ‘A’?
+## 28)	Write a SQL query to find the names of employees that begin with ‘A’?
 To display name of the employees that begin with ‘A’, type in the below command:
 *	`SELECT * FROM Table_name WHERE EmpName like 'A%'`
 
-##29)	Write a SQL query to get the third highest salary of an employee from employee_table?
+## 29)	Write a SQL query to get the third highest salary of an employee from employee_table?
 *`SELECT TOP 1 salary FROM(
 *SELECT TOP 3 salary FROM employee_table
 *ORDER BY salary DESC) AS emp
 *ORDER BY salary ASC;`
 
-##30)	How can you insert NULL values in a column while inserting the data?
+## 30)	How can you insert NULL values in a column while inserting the data?
 NULL values can be inserted in the following ways:
 *	Implicitly by omitting column from column list.
 *	Explicitly by specifying NULL keyword in the VALUES clause
 *`INSERT INTO tablename (col1,col2,col3) VALUES ( NULL,NULL,NULL);`
 *`INSERT INTO tablename (col1,col2) VALUES ( 100,”name”);`
 
-##31)	What is the main difference between ‘BETWEEN’ and ‘IN’ condition operators?
+## 31)	What is the main difference between ‘BETWEEN’ and ‘IN’ condition operators?
 BETWEEN operator is used to display rows based on a range of values in a row whereas the IN condition operator is used to check for values contained in a specific set of values.
 Example of BETWEEN:
 *`SELECT * FROM Students where ROLL_NO BETWEEN 10 AND 50;`
 Example of IN: SELECT * FROM students where ROLL_NO IN (8,15,25);
 
-##32)	What is the difference between ‘HAVING’ CLAUSE and a ‘WHERE’ CLAUSE?
+## 32)	What is the difference between ‘HAVING’ CLAUSE and a ‘WHERE’ CLAUSE?
 HAVING clause can be used only with SELECT statement. It is usually used in a GROUP BY clause and whenever GROUP BY is not used, HAVING behaves like a WHERE clause. 
 Having Clause is only used with the GROUP BY function in a query whereas WHERE Clause is applied to each row before they are a part of the GROUP BY function in a query.
 
-##33)	List some case manipulation functions in SQL?
+## 33)	List some case manipulation functions in SQL?
 There are three case manipulation functions in SQL, namely:
 LOWER: This function returns the string in lowercase. It takes a string as an argument and returns it by converting it into lower case. Syntax:
  LOWER(‘string’)
@@ -172,77 +172,76 @@ LOWER: This function returns the string in lowercase. It takes a string as an ar
 Syntax:		UPPER(‘string’)
 *	INITCAP: This function returns the string with the first letter in uppercase and rest of the letters in lowercase. Syntax:		 INITCAP(‘string’)
 
-##32)	What does UNION do? What is the difference between UNION and UNION ALL?
+## 32)	What does UNION do? What is the difference between UNION and UNION ALL?
 UNION merges the contents of two structurally-compatible tables into a single combined table. The difference between UNION and UNION ALL is that UNION will omit duplicate records whereas UNION ALL will include duplicate records.
 It is important to note that the performance of UNION ALL will typically be better than UNION, since UNION requires the server to do the additional work of removing any duplicates. So, in cases where is is certain that there will not be any duplicates, or where having duplicates is not a problem, use of UNION ALL would be recommended for performance reasons.
 
-##33)	What is the difference between the WHERE and HAVING clauses?
+## 33)	What is the difference between the WHERE and HAVING clauses?
 When GROUP BY is not used, the WHERE and HAVING clauses are essentially equivalent.
 However, when GROUP BYis used:
 *	The WHERE clause is used to filter records from a result. The filtering occurs before any groupings are made.
 *	The HAVING clause is used to filter values from a group (i.e., to check conditions after aggregation into groups has been performed).
 
-##34)	What is the group by clause used for?
+## 34)	What is the group by clause used for?
 The group by clause combines all those records that have identical values in a particular field or any group of fields.
 
-##35)	What is Auto Increment in SQL?
+## 35)	What is Auto Increment in SQL?
 Auto increment keyword allows the user to create a unique number to get generated when a new record is inserted into a table. Auto increment keyword can be used whenever Primary Key is used. AUTO INCREMENT keyword is used in Oracle and IDENTITY keyword is used in SQL Server.
-##36)	30. What is a temp table?
+## 36)	30. What is a temp table?
 Ans. A temp table is a temporary storage structure to store the data temporarily.
-##37)	31. How to avoid duplicate records in a query? 
+## 37)	31. How to avoid duplicate records in a query? 
 The SQL SELECT DISTINCT query is used to return only unique values. It eliminates all the duplicated values.
-##38)	How to find the duplicate records in a table?
+## 38)	How to find the duplicate records in a table?
 *`SELECT column_name, COUNT(column_name)
 *FROM table_name
 *GROUP BY column_name
 *HAVING COUNT(column_name) > 1;`
 
-##39)	What is the difference between Rename and Alias?
+## 39)	What is the difference between Rename and Alias?
 ‘Rename’ is a permanent name given to a table or column
 ‘Alias’ is a temporary name given to a table or column.
 40)	What is the difference between UNIQUE and PRIMARY KEY constraints?
 There should be only one PRIMARY KEY in a table whereas there can be any number of UNIQUE Keys.
 PRIMARY KEY doesn’t allow NULL values whereas unique key allows NULL values.
-##41)	What is a NULL value?
+## 41)	What is a NULL value?
 A field with a NULL value is a field with no value. A NULL value is different from a zero value or a field that contains spaces. A field with a NULLvalue is one that has been left blank during record creation. Assume, there is a field in a table is optional and it is possible to insert a record without adding a value to the optional field then the field will be saved with a NULLvalue.
-##42)	What is the difference between NULL value, Zero, and Empty/Blank space?
+## 42)	What is the difference between NULL value, Zero, and Empty/Blank space?
 As I mentioned earlier, Null value is field with no value which is different from zero value and blank space.
 Null value is a field with no value.
 Zero is a number
 Blank space is the value we provide. The ASCII value of space is CHAR(32).
 
 NULL is a absence of value, where a field having NULL is not allocated any memory, where as Empty fields have empty value with allocated space in memory, setting the value to an empty string or empty character ("" or '')
-##43)	How to Test for NULL Values?
+## 43)	How to Test for NULL Values?
 A field with a NULL value is a field with no value. NULL value cannot be compared with other NULL values. Hence, It is not possible to test for NULLvalues with comparison operators, such as =, <, or <>. For this, we have to use the IS NULL and IS NOT NULL operators.
 Example:
 * `SELECT column_names FROM table_name WHERE column_name IS NULL;`
 * `SELECT column_names FROM table_name WHERE column_name IS NOT NULL;`
-##44)	What is Stored procedure?
+## 44)	What is Stored procedure?
 A Stored Procedure is a collection of SQL statements that have been created and stored in the database to perform a particular task. The stored procedure accepts input parameters and processes them and returns a single value such as a number or text value or a result set (set of rows).
-##45)	What is a Trigger?
+## 45)	What is a Trigger?
 A Trigger is a SQL procedure that initiates an action in response to an event (Insert, Delete or Update) occurs. When a new Employee is added to an Employee_Details table, new records will be created in the relevant tables such as Employee_Payroll, Employee_Time_Sheet etc.,
 
-##46)	Which TCP/IP port does different database are run?
+## 46)	Which TCP/IP port does different database are run?
 By default, Microsoft SQL Server is 1433
 By default, MYSQL is 3306
 By default, Oracle is 1521
 
-##47)	Define the SELECT INTO statement.
+## 47)	Define the SELECT INTO statement.
 The SELECT INTO statement copies data from one table into a new table. The new table will be created with the column-names and types as defined in the old table. You can create new column names using the AS clause.
-48)	SELECT *
-INTO newtable [IN externaldb]
+## 48)	SELECT * INTO newtable [IN externaldb]
 FROM oldtable
 WHERE condition;
-##49)	Define the SELECT INTO statement.
+## 49)	Define the SELECT INTO statement.
 The SELECT INTO statement copies data from one table into a new table. The new table will be created with the column-names and types as defined in the old table. You can create new column names using the AS clause.
-##50)	What is the difference between Delete, Truncate and Drop command?
+## 50)	What is the difference between Delete, Truncate and Drop command?
 The difference between the Delete, Truncate and Drop command is
 
 *	Delete command is a DML command, it is used to delete rows from a table. It can be rolled back.
 *	Truncate is a DDL command, it is used to delete all the rows from the table and free the space containing the table. It can’t be rolled back.
 *	Drop is a DDL command, it removes the complete data along with the table structure (unlike truncate command that removes only the rows). All the tables’ rows, indexes, and privileges will also be removed.
 
-##51)	What are string functions in SQL?
+## 51)	What are string functions in SQL?
 SQL string functions are used primarily for string manipulation. Some of the widely used SQL string functions are
 * •	LEN() – It returns the length of the value in a text field
 * •	LOWER() – It converts character data to lower case
@@ -253,19 +252,21 @@ SQL string functions are used primarily for string manipulation. Some of the wid
 * •	CONCAT() – Concatenate function combines multiple character strings together
 * •	REPLACE() –  To update the content of a string.
 
-##52)	Describe SQL comments?
+## 52)	Describe SQL comments?
 Single Line Comments: Single line comments start with two consecutive hyphens (--) 
 and ended by the end of the line
 Multi-Line Comments: Multi-line comments start with /* and end with */. Any text between /* and */ will be ignored.
 
-##53)	What is the difference between NVL and NVL2 functions?
+## 53)	What is the difference between NVL and NVL2 functions?
 he NVL (exp1, exp2) function converts the expression exp1 to the target expression exp2 if exp1 contains NULL. exp1 has same data type as that of a return value.
 The NVL2 (exp1, exp2, exp3) function checks the first expression exp1, if exp1 is not null then, the second expression exp2 is returned as a result. If the first expression exp1 is null, then the third expression exp3 is returned as a result.
-##54) How to fetch common records from two tables?
-using INTERSECT
 
-ADVANCED SQL Questions:
-###001) is there any way to find out column is indexed or not? If yes how?
+## 54) How to fetch common records from two tables?
+using INTERSECT
+`select studentId from student INTERSECT select studentId from exam;`
+
+### ADVANCED SQL Questions:
+### 001) is there any way to find out column is indexed or not? If yes how?
 select * from all_ind_columns where table_name='VGITRANTBL';
 output sample:
 * 	INDEX_OWNER	INDEX_NAME	TABLE_OWNER	TABLE_NAME	COLLMN_NAME	COLLMN_POSITION	COLLUMN_LENGTH	CHAR_LENGTH	DESCEND
