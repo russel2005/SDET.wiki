@@ -265,6 +265,9 @@ The NVL2 (exp1, exp2, exp3) function checks the first expression exp1, if exp1 i
 using INTERSECT
 `select studentId from student INTERSECT select studentId from exam;`
 
+## 55) How to fecth ODD and EVEN row numbers
+`select studentID from ( select rowno, studentID from stuent) where mod(rowno, 2)=0;` Even, reminder for Odd =1
+
 ### ADVANCED SQL Questions:
 ### 001) is there any way to find out column is indexed or not? If yes how?
 select * from all_ind_columns where table_name='VGITRANTBL';
@@ -273,9 +276,9 @@ output sample:
 * 1	AWDVGIOWNER	VGITRANTBL_PK	AWDVGIOWNER	VGITRANTBL	TYPECD	1	8	8	ASC
 * 2	AWDVGIOWNER	VGITRANTBL_PK	AWDVGIOWNER	VGITRANTBL	KEYCD	2	15	15	DSC
 
-###002) Explain Rank as aggregate function with examples. (100% Advanced SQL Interview Questions )?
+### 002) Explain Rank as aggregate function with examples. (100% Advanced SQL Interview Questions )?
 
-###003) How many types of privileges available in SQL?
+### 003) How many types of privileges available in SQL?
 System Privilege: System privileges deal with an object of a particular type and specifies the right to perform one or more actions on it which include Admin allows a user to perform administrative tasks, ALTER ANY INDEX, ALTER ANY CACHE GROUP CREATE/ALTER/DELETE TABLE, CREATE/ALTER/DELETE VIEW etc.
 Object Privilege: This allows to perform actions on an object or object of another user(s) viz. table, view, indexes etc. Some of the object privileges are EXECUTE, INSERT, UPDATE, DELETE, SELECT, FLUSH, LOAD, INDEX, REFERENCES etc.
 ###004) How to select first 5 characters from First name in Employee table?
@@ -284,14 +287,14 @@ MS SQL: Select Substr(First_name,1,5) from Employee;
 MySQL: Select Substr(First_name,1,5) from Employee;
 
 
-###005) What is subquery?
+### 005) What is subquery?
 Subquery is query within query.
 Select * from Employee where dept_no In 
 (Select dept_no from department where department_name=’Oracle’);  --or
 Select * from emp E where Not exists(Select dept From emp D where E.dept != D.dept);
 
-Exam Exercise:
-Q.1001 For a table orders having a column defined simply as customer_id VARCHAR(100), consider the following two query results:
+## Exam Exercise:
+### Q.1001 For a table orders having a column defined simply as customer_id VARCHAR(100), consider the following two query results:
 SELECT count(customer_id) AS total FROM orders;
 +-------+
 | total |
@@ -308,7 +311,7 @@ Given the above query results, what will be the result of the query below?
 SELECT count(customer_id) AS cust_not_123_total FROM orders WHERE customer_id <> '123';
 
 Answer:   ?
-Q.1002 Given the following tables:
+### Q.1002 Given the following tables:
 `sql> SELECT * FROM runners;
 +----+--------------+
 | id | name         |
@@ -329,7 +332,7 @@ Q.1002 Given the following tables:
 +----+----------------+-----------+`
 
 	
-What will be the result of the query below?
+### What will be the result of the query below?
 sql> SELECT * FROM runners WHERE id NOT IN (SELECT winner_id FROM races);
 Explain your answer and also provide an alternative version of this query that will avoid the issue that it exposes.
 Answer:
@@ -337,7 +340,7 @@ Surprisingly, given the sample data provided, the result of this query will be a
 
 `SELECT * FROM runners WHERE id NOT IN (SELECT winner_id FROM races WHERE winner_id IS NOT null);`
 
-##Q.1003
+### Q.1003
 What is wrong with this SQL query? Correct it so it executes properly.
 `SELECT Id, YEAR(BillingDate) AS BillingYear 
 FROM Invoices
@@ -351,7 +354,7 @@ The correct query should be:
 FROM Invoices
 WHERE YEAR(BillingDate) >= 2010;`
 
-##Q.1004
+### Q.1004
 Write an SQL Query to find list of Employee_Name start with ‘E’ from the below table
 |  Employee_Name   	|  Salary|
 -----------------------------------------
@@ -363,13 +366,13 @@ Write an SQL Query to find list of Employee_Name start with ‘E’ from the bel
 
 Answer: SELECT * FROM Employee_Details WHERE Employee_Name like 'E%';
 
-##Q.1005
+### Q.1005
 Assume a schema of Emp ( Id, Name, DeptId ) , Dept ( Id, Name).
 If there are 10 records in the Emp table and 5 records in the Dept table, how many rows will be displayed in the result of the following SQL query:
 Select * From Emp, Dept;
 Explain your answer:
 as a “cartesian product” or “cross join”, which is the default whenever the ‘where’ clause is omitted. The query will result in 50 rows.
-##Q.1006
+### Q.1006
 Given a table SALARIES, such as the one below, that has m = male and f = female values. Swap all f and m values (i.e., change all f values to m and vice versa) with a single update query and no intermediate temp table.
 Id  Name  	Sex  Salary
 1   A     		m     2500
@@ -380,7 +383,7 @@ Id  Name  	Sex  Salary
 Answer:
 UPDATE SALARIES SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END
 
-##Q.1007
+### Q.1007
 To select all the even/odd number records from a table:
 select empno, ename from emp where mod(empno,2)=0;   even records in oracle
 select empno, ename from emp where mod(empno,2)=1;	odd records in oracle
@@ -389,7 +392,7 @@ Select * from table where id % 2 <> 0;   odd in mysql
 SELECT * FROM EMPLOYEE 
 WHERE id IN(SELECT id FROM EMPLOYEE WHERE id%2 = 0);  even in mysql with subquery
 
-##Q.1008
+### Q.1008
 
 Write a SQL query to find the 10th highest employee salary from an Employee table. Explain your answer. (Note: You may assume that there are at least 10 records in the Employee table.)
 Answer: This can be done as follows:
@@ -417,7 +420,7 @@ And in PostgreSQL this can be:
 
 SELECT DISTINCT Salary FROM Employee ORDER BY Salary DESC LIMIT 1 OFFSET 9;
 
-##Q.1008
+### Q.1008
 Find the SQL statement below that is equal to the following: 
 SELECT name FROM customer WHERE state = 'VA';
 
@@ -439,14 +442,14 @@ Answer:
 SELECT TOP 100 user_id FROM dbo.users WHERE user_id % 2 = 1 ORDER BY user_id
 
 
-##Q.1010
+### Q.1010
 
 How can you select all the even number records from a table? 
 Answer: To select all the even number records from a table:
 Select * from table where id % 2 = 0 
 
 
-##Q.1011
+### Q.1011
 
 Given a table Employee having columns empName and empId, what will be the result of the SQL query below?
 
@@ -454,7 +457,7 @@ select empName from Employee order by 2 desc;
 
 Answer: cause the statement to throw an error while executing the above sql query. “Order by 2” is only valid when there are at least two columns being used in select statement.
 
-##Q.1012
+### Q.1012
 
 What is the command used to fetch the first 5 characters of a string?
 Some of the ways to fetch the first 5 characters of a string are as follows:
@@ -463,11 +466,11 @@ Answer:
 SELECT RIGHT(EmpName,5) AS EmployeeName FROM Employee
 SELECT SUBSTRING(EmpName,1,5) AS EmployeeName FROM Employee
 
-##Q.1013
+### Q.1013
 How do you get the last id without the max function?
 In MySQL:	         select id from table order by id desc limit 1
 In SQL Server:	select top 1 id from table order by id desc
-Q.1014
+### Q.1014
 Write a query to insert/update Col2’s values to look exactly opposite to Col1’s values.
 
 Col1	Col2
@@ -484,7 +487,7 @@ Answer:
 update table set col2 = case when col1 = 1 then 0 else 1 end;
 
 
-##Q.1015
+### Q.1015
 
 Table is as follows:
 
@@ -497,7 +500,7 @@ Print the rows which have ‘Yellow’ in one of the columns C1, C2, or C3, but 
 Answer:
 SELECT * FROM table WHERE 'Yellow' IN (C1, C2, C3);
 
-##Q.1015
+### Q.1015
 
 Consider the Employee table below.
 Emp_Id	Emp_name	Salary	Manager_Id
@@ -527,7 +530,7 @@ group by b.emp_id, b.emp_name
 order by b.emp_id;
 
 
-##Q.1016
+### Q.1016
 
 How to add new Employee details in an Employee_Details table with the following details?
 Employee_Name: John, Salary: 5500, Age: 29?
@@ -536,7 +539,7 @@ Answer:
 INSERT into Employee_Details (Employee_Name, Salary, Age) VALUES (‘John’, 5500 , 29);
 
 
-##Q.1017
+### Q.1017
 How to find a duplicate record?
 
 1.	1.duplicate records with one field
@@ -552,7 +555,7 @@ How to find a duplicate record?
 >  GROUP BY name, email
 >  HAVING COUNT(*) > 1;
 
-##Q.1018
+### Q.1018
 What is the difference between Union and Union All command?
 Table1 has 10 records, Table2 has 10 records. Last record from both the tables are same.
 If you run Union query.
@@ -570,12 +573,12 @@ Union all Output: Total 19 records
 
 Note: Data type of all the columns in the two tables should be same.
 
-##Q.1019  
+### Q.1019  
 How to add a column ‘Salary’ to a table Employee_Details?
 
 Answer: ALTER TABLE Employee_Details ADD (Salary);
 
-##Q.1020
+### Q.1020
 Given the following tables:
 
 > SELECT * FROM users;
@@ -620,25 +623,25 @@ Output:
 > 1        John Doe      1            August, 02 2015 00:00:00  3
 > 3        Alice Jones   2            August, 02 2015 00:00:00  2
 
-##Q.1021
+### Q.1021
 How to change a value of the field ‘Salary’ as 7500 for an Employee_Name ‘John’ in a table Employee_Details?
 
 Answer:
 UPDATE Employee_Details set Salary = 7500 where Employee_Name = ‘John’;
 
-##Q.1022
+### Q.1022
 Write the command to remove all Players named Sachin from the Players table.
 
 Answer: DELETE from Players WHERE Player_Name = ‘Sachin’
 
-##Q.1023
+### Q.1023
 How do you copy data from one table to another table?
 INSERT INTO table2 (column1, column2, column3 ...)
 SELECT column1, column2, column3...
 FROM table1
 WHERE condition;
 
-##Q.1024
+### Q.1024
 Write an SQL Query to find an Employee_Name whose Salary is equal or greater than 5000 from the below table Employee_Details.
 > |  Employee_Name   	|  Salary|
 > -----------------------------------------
@@ -650,7 +653,7 @@ Write an SQL Query to find an Employee_Name whose Salary is equal or greater tha
 
 Answer: `SELECT Employee_Name FROM Employee_Details WHERE Salary>=5000;`
 
-##Q.1025
+### Q.1025
 How do you update F as M and M as F from the below table TestTable? 
 > |  Name    	|  Gender  |
 > -------------------------------------
@@ -663,7 +666,7 @@ How do you update F as M and M as F from the below table TestTable?
 Answer: `UPDATE TestTable SET Gender = CASE Gender WHEN 'F' THEN 'M' ELSE 'F' END;`
 
 Advanced
-##Q.1026 
+### Q.1026 
 Given these contents of the Customers table:
 > Id	Name			ReferredBy
 > 1	John Doe		NULL
@@ -689,7 +692,7 @@ Watch out for the following, though!
 This will return the same faulty set as the original. Why? We already covered that: Anything compared to NULL evaluates to the third value in the three-valued logic: UNKNOWN. That “anything” includes NULL itself! That’s why SQL Server provides the IS NULL and IS NOT NULL operators to specifically check for NULL. Those particular operators will always evaluate to true or false.
 Even if a candidate doesn’t have a great amount of experience with SQL Server, diving into the intricacies of three-valued logic in general can give a good indication of whether they have the ability to learn it quickly or whether they will struggle with it.
 
-##Q.1027 
+### Q.1027 
 
 Given a table TBL with a field Nmbr that has rows with the following values:
 
@@ -700,7 +703,7 @@ Write a query to add 2 where Nmbr is 0 and add 3 where Nmbr is 1.
 Answer:
 update TBL set Nmbr = case when Nmbr = 0 then Nmbr+2 else Nmbr+3 end;
 
-##Q.1028 
+### Q.1028 
 
 What will be the output of the below query, given an Employee table having 10 records?
 
