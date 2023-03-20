@@ -174,7 +174,7 @@ The Java string constant pool is an area in heap memory where Java stores litera
  * ` String str = new String(“GeeksForGeeks”);`
 
 ### 20) Why String objects are immutable in java?
-Because java uses the concept of string literal. Suppose there are 5 reference variables, all refers to one object “name”.  if one reference variable changes the value of the object, it will be affected to all the reference variables, that’s why string objects are immutable.
+Because java uses the concept of string literal. Suppose there are 5 reference variables, all refer to one object “name”.  if one reference variable changes the value of the object, it will be affected by all the reference variables, that’s why string objects are immutable. The String objects are cached in the String pool, and it makes the String immutable.
 
 ### 21) What is upcasting?
 When reference variable of Parent class refers to child class.
