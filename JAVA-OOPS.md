@@ -31,7 +31,9 @@ The ability to reuse code is the main advantage of inheritance. Java doesn’t h
 * `Public abstract interface IManupulation{`
 * `Public abstract void add();`
 * `Public abstract void subtract();}`
-
+### 7)	What is an Object and what is Class?
+* An object is an instance of a class.
+* A class is a template or blueprint from which object are created.
 ### **Threadsafe vs Synchronized**
 * **Thread safe** means that a method or class instance can be used by multiple threads at the same time without any problems occurring. 
 * **Synchronized** means only one thread can operate at single time.
