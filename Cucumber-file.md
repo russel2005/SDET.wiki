@@ -8,21 +8,23 @@ The feature file contains the Gherkin source.
 `@RunWith(Cucumber.class)` // Junit annotation tells JUnit to run this class as Cucumber test
 //@CucumberOptions annotation provide feature file and step definition class location
 
-`package cucumberTest;`
+1. `package cucumberTest;`
 
-`import org.junit.runner.RunWith;`
-`import cucumber.api.CucumberOptions;`
-`import cucumber.api.junit.Cucumber;`
+1. `import org.junit.runner.RunWith;`
+1. `import cucumber.api.CucumberOptions;`
+1. `import cucumber.api.junit.Cucumber;`
 
-`@RunWith(Cucumber.class)`
-`@CucumberOptions(`
-		`features = "Feature"`
-		`,glue={"stepDefinition"}`
-		`)`
+1. `@RunWith(Cucumber.class)`
+1. `@CucumberOptions(`
+1. 		`features = "Feature",`
+1. 		`glue={"stepDefinition"},`
+1.                 `plugin =  {"pretty"},`
+1.                 `monochrome = true`
+1. 		`)`
 
-`public class TestRunner {`
+1. `public class TestRunner {`
 
-`}
+1. `}
 
 **What approach you follow TDD vs BDD vs ATDD**
 **TDD** (Test Driven Development)
