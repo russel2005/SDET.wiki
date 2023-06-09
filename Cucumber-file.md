@@ -5,8 +5,8 @@ The feature file contains the Gherkin source.
 
 ### Background: it runs before each scenario but after any `@Before` hook
 **Cucumber test runner class>RunAdhocCukes.java**
-`@RunWith(Cucumber.class)` // Junit annotation tells JUnit to run this class as Cucumber test
-//@CucumberOptions annotation provide feature file and step definition class location
+`@RunWith(Cucumber.class)` // Junit annotation tells JUnit to run this class as a Cucumber test
+//@CucumberOptions annotation provides feature file and step definition class location
 
 * `package cucumberTest;`
 
@@ -16,11 +16,11 @@ The feature file contains the Gherkin source.
 
 * `@RunWith(Cucumber.class)`
 * `@CucumberOptions(`
-> * 	  `features = "Feature",`
-> * 	  `glue={"stepDefinition"},`
-> *         `plugin =  {"pretty"},`
-> *         `monochrome = true`
-* 	`)`
+> * 	  `features = "src/test/java/Features",`
+> * 	  `glue={"stepDefinitions"},`
+> *       `plugin =  {"pretty"},`
+> *       `monochrome = true`
+* `)`
 
 * `public class TestRunner {`
 
