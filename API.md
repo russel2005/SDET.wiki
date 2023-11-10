@@ -46,6 +46,8 @@ example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
 `#`
 
 `import requests`
+
+
 `def get_bearer_token(client_id, client_secret, username, password, token_url):`
     `# Set up the data for the token request`
     `token_data = {`
@@ -53,6 +55,7 @@ example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
         `'username': username,`
         `'password': password,`
     `}`
+
     `headers = {'Content-Type': 'application/x-www-form-urlencoded', }`
     `auth = (client_id, client_secret)`
     `response = requests.post(token_url, data=token_data, headers=headers, auth=auth)`
