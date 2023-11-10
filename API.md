@@ -42,3 +42,49 @@ note: it is not part of the path, it is additional information when we calling t
 * PATH param: it defines before '?' mark. 
 example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
 * note: here `apiVersion` and `id` is path param. and use ':' before the key. we can't disable the path param.
+====================Bearer Token test===============================
+`import requests`
+
+
+`def get_bearer_token(client_id, client_secret, username, password, token_url):`
+    `# Set up the data for the token request`
+    `token_data = {`
+        `'grant_type': 'password',`
+        `'username': username,`
+        `'password': password,`
+    `}`
+    `headers = {'Content-Type': 'application/x-www-form-urlencoded', }`
+    `auth = (client_id, client_secret)`
+    `response = requests.post(token_url, data=token_data, headers=headers, auth=auth)`
+
+    `# Check if the request was successful`
+    `if response.status_code == 200:`
+        `token = response.json().get('access_token')`
+        `return token`
+    `else:`
+        `print(f"Token request failed with status code {response.status_code}")`
+        `return None`
+
+
+# Replace these values with your actual client credentials and authentication details
+`client_id = 'your_client_id'`
+`client_secret = 'your_client_secret'`
+`username = 'your_username'`
+`password = 'your_password'`
+`token_url = 'https://example.com/token'  `
+
+# Get the Bearer token
+`bearer_token = get_bearer_token(client_id, client_secret, username, password, token_url)`
+
+# Use the obtained Bearer token in your API requests
+`if bearer_token:`
+    `api_endpoint = 'your_api_endpoint_here'`
+    `headers = {'Authorization': f'Bearer {bearer_token}'}`
+    `response = requests.get(api_endpoint, headers=headers)`
+
+    `if response.status_code == 200:`
+        `print("Request successful")`
+        `print(response.json())`
+    `else:`
+        `print(f"Request failed with status code {response.status_code}")`
+        `print(response.text)`
