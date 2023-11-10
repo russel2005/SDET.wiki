@@ -47,7 +47,6 @@ example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
 
 `import requests`
 
-
 `def get_bearer_token(client_id, client_secret, username, password, token_url):`
     `# Set up the data for the token request`
     `token_data = {`
@@ -69,6 +68,7 @@ example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
         `return None`
 
 `### Replace these values with your actual client credentials and authentication details`
+
     `client_id = 'your_client_id'`
     `client_secret = 'your_client_secret'`
     `username = 'your_username'`
@@ -76,9 +76,11 @@ example: `https://api.trello.com/:apiVersion/boards/:id?name=my new board name`
     `token_url = 'https://example.com/token'  `
 
 `### Get the Bearer token`
+
 `bearer_token = get_bearer_token(client_id, client_secret, username, password, token_url)`
 
 `### Use the obtained Bearer token in your API requests`
+
 `if bearer_token:`
     `api_endpoint = 'your_api_endpoint_here'`
     `headers = {'Authorization': f'Bearer {bearer_token}'}`
