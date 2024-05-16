@@ -21,9 +21,10 @@
 **What are your role responsibilities?**
 I'm performing a Sr. Automation Engg, doing 60/40 % auto/manual testing. involved in front-end automation as well as backend automation. front-end automation point of view, I'm using selenium webdriver with java language binding. I'm pretty much comfortable with Java and all the object-oriented programming concept like inheritance, polymorphism (method overloading, method overriding), exception handling.
 I also involved in back-end automation activities. using rest assured, we had lots of backend services, lots of API are there, so we are responsible for that automation.
-Involved in the sprint plan of the project
-Identified the test sets to be automated
+Involved in the sprint plan of the project,
+Identified the test sets to be automated,
 Analyzed user stories and develop Test scenarios and Test cases.
+Managing the Knowledge Transfer, monitoring and tracking the progress at application level, conduction training for the new peers, conducting interviews.
 
 **Have you created any Framework?**
 **for a beginner:** You can say “No, I didn’t get a chance to create a framework from scratch. I have used the framework which is already available. My contribution is mostly in creating test cases by using the existing framework.”
@@ -46,11 +47,11 @@ We need to specify in and out of our Test Automation Framework such as:
 * k.	Version Control System used and Continues Integration Tool used.
 
 
-Why do you want to join this company?
+**Why do you want to join this company?**
 Because i can lean a lot of things from you, and i believe you are doing amazing work over there, definitely i want to be a part of the team, so we can both work together and achieve the goal.
 
-How do you update yourself?
-I do follow lots of youtube channels, blogs, a lot of git repository follow. 
+**How do you update yourself?**
+I do follow lots of youtube channels, blogs, a lot of git repository code walkthrough. 
 
 
 
